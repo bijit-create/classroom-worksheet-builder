@@ -1,0 +1,958 @@
+{
+  "spec_version": "1.0",
+  "worksheet_id": "G3_FRAC_HALF_QUARTER_A",
+  "title": "Halves and quarters",
+  "subtitle": "Practice after the paper-folding lesson",
+  "grade": 3,
+  "subject": "Mathematics",
+  "language": "en",
+  "purpose": "independent_practice",
+  "time_minutes": 25,
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "learner_fields": [
+    "Name",
+    "Class",
+    "Date"
+  ],
+  "curriculum": {
+    "board": "NCERT",
+    "book": "Grade 3 Mathematics textbook",
+    "chapter": "Fractions / equal sharing (confirm chapter name)",
+    "pages": "confirm",
+    "alignment_status": "unverified",
+    "note": "Confirm the chapter and printed pages in the current textbook before release; the example was written from the teacher's lesson, not from the book."
+  },
+  "sources": [
+    {
+      "id": "LESSON",
+      "title": "Teacher's paper-folding lesson (2 periods)",
+      "locator": "class notes, week 6"
+    }
+  ],
+  "preparation": "Two periods of folding paper strips and circles into equal parts, naming half and quarter, and rejecting unequal folds. Learners have written 1/2 and 1/4 with the teacher and shaded one part of folded shapes. In the second period the class folded a quarter-strip again and saw that two quarters cover the same as one half.",
+  "knowledge": [
+    {
+      "id": "K_equal_parts",
+      "type": "concept",
+      "concept_kind": "property",
+      "label": "equal parts",
+      "meaning": "Every piece covers the same amount as every other piece, with none of the whole left over. How the pieces are shaped or turned does not come into it.",
+      "defining_conditions": [
+        "the whole is used up, with nothing left over",
+        "each piece covers the same amount as each other piece"
+      ],
+      "positive_range": [
+        "a bar cut into 2",
+        "a circle cut into 4",
+        "a square cut corner to corner",
+        "pieces of the same amount but different shape",
+        "the cut not lying down the middle of the picture"
+      ],
+      "near_nonexamples": [
+        "a bar cut into 2 pieces of different size",
+        "a circle in 4 parts where one is larger",
+        "a shape cut with a piece left over"
+      ],
+      "irrelevant_variation": [
+        "the shape of the whole",
+        "how the shape is turned",
+        "which parts are shaded",
+        "the size of the whole"
+      ]
+    },
+    {
+      "id": "K_half",
+      "type": "concept",
+      "concept_kind": "relational",
+      "label": "one half",
+      "meaning": "One of two equal parts of one whole. It says how much of that whole, not a fixed amount: half of a big roti is more than half of a small one.",
+      "defining_conditions": [
+        "the whole is cut into 2 equal parts",
+        "one of those parts is taken"
+      ],
+      "positive_range": [
+        "half a bar",
+        "half a circle",
+        "half of a group of 8 squares",
+        "two quarters shaded when they are not next to each other"
+      ],
+      "near_nonexamples": [
+        "one of 2 pieces that are not equal",
+        "one of 4 equal parts",
+        "2 parts shaded out of 5"
+      ],
+      "irrelevant_variation": [
+        "the shape",
+        "how it is turned",
+        "whether the shaded parts touch",
+        "the size of the whole"
+      ]
+    },
+    {
+      "id": "K_quarter",
+      "type": "concept",
+      "concept_kind": "relational",
+      "label": "one quarter",
+      "meaning": "One of four equal parts of one whole.",
+      "defining_conditions": [
+        "the whole is cut into 4 equal parts",
+        "one of those parts is taken"
+      ],
+      "positive_range": [
+        "a quarter of a circle",
+        "a quarter of a square cut into 4 strips",
+        "a quarter of a square cut into 4 smaller squares"
+      ],
+      "near_nonexamples": [
+        "one of 4 pieces that are not equal",
+        "one of 2 equal parts",
+        "1 part shaded out of 3"
+      ],
+      "irrelevant_variation": [
+        "the shape",
+        "how it is turned",
+        "which of the four parts is taken"
+      ]
+    },
+    {
+      "id": "K_two_quarters_make_a_half",
+      "type": "principle",
+      "label": "two quarters make one half",
+      "meaning": "Two of four equal parts cover the same amount as one of two equal parts of the same whole. The same amount of shading can carry more than one name."
+    },
+    {
+      "id": "K_cut_shape",
+      "type": "representation",
+      "label": "a shape cut into parts",
+      "meaning": "A bar or a circle drawn with lines across it, where each region is one part and shading marks the parts being talked about. The learner must already read a line across a shape as a cut and a grey region as 'this part', or the picture is a second thing to learn."
+    }
+  ],
+  "objectives": [
+    {
+      "id": "S1",
+      "level": "skill",
+      "response": "choice",
+      "text": "Decide whether a shape is cut into halves or quarters: the parts must be equal.",
+      "range": "bars and circles; cut into 2 and into 4; equal cuts and unequal cuts; the shape turned different ways; shaded parts touching and not touching",
+      "uses_concepts": [
+        "K_equal_parts",
+        "K_half",
+        "K_quarter",
+        "K_cut_shape"
+      ],
+      "skill_codes": []
+    },
+    {
+      "id": "S2",
+      "level": "skill",
+      "response": "name",
+      "text": "Write the fraction for the shaded part of a shape cut into 2 or 4 equal parts.",
+      "range": "2 and 4 parts; 1 and 2 parts shaded; bars and circles; shaded parts next to each other and apart",
+      "uses_concepts": [
+        "K_equal_parts",
+        "K_half",
+        "K_quarter",
+        "K_cut_shape"
+      ]
+    },
+    {
+      "id": "S3",
+      "level": "skill",
+      "response": "construct",
+      "text": "Cut a shape into halves or quarters by drawing the line or lines.",
+      "range": "rectangles and circles; into 2 and into 4; the shape upright and turned",
+      "uses_concepts": [
+        "K_equal_parts",
+        "K_half",
+        "K_quarter"
+      ]
+    },
+    {
+      "id": "S4",
+      "level": "skill",
+      "response": "construct",
+      "text": "Shade one half or one quarter of a shape that is already cut into equal parts.",
+      "range": "circles and bars; 2 and 4 parts; halves and quarters",
+      "uses_concepts": [
+        "K_half",
+        "K_quarter",
+        "K_cut_shape"
+      ]
+    },
+    {
+      "id": "S5",
+      "level": "skill",
+      "response": "produce",
+      "text": "Find one half of a group of objects.",
+      "range": "groups of 4, 6, 8 and 10; objects in a row and in a block",
+      "uses_concepts": [
+        "K_half"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "MC1",
+      "text": "Counts the pieces without checking that they are equal: any two pieces are 'halves'.",
+      "source": "teacher observation",
+      "respond": "Take the same strip. Fold it once in the middle, then once off-centre. Fold each again to test: do the two parts match? Only matching parts are halves. Then return to the item."
+    },
+    {
+      "id": "MC2",
+      "text": "Writes shaded over unshaded (1 shaded, 3 unshaded → writes 1/3).",
+      "source": "teacher observation",
+      "respond": "Count ALL the parts first and write that number under the line. Then count the shaded parts and write that on top. Re-do the item, then one new figure."
+    },
+    {
+      "id": "MC3",
+      "text": "Thinks a quarter is bigger than a half because 4 is bigger than 2.",
+      "source": "teacher observation",
+      "respond": "Fold one roti-circle in half and another in quarters. Put one half on top of one quarter. Which covers more? More cuts means smaller pieces. Test with a fresh pair."
+    }
+  ],
+  "instructions": [
+    "Read each question.",
+    "Look at the whole shape before you answer.",
+    "Each part tells you what to do."
+  ],
+  "example_sets": [
+    {
+      "section": "A",
+      "holds": "the question 'What fraction is shaded?', printed bars and circles of one ink",
+      "varies": "bar or circle, two or four parts, which parts are shaded (right, middle, apart), how many are shaded",
+      "contrasts": [],
+      "new_instances": "The class folded strips and circles; every figure here is printed and the shaded part is never the left-hand one the teacher shaded first."
+    },
+    {
+      "section": "B",
+      "holds": "the question 'Is one half shaded?', one part or two parts shaded, figures of the same width",
+      "varies": "bar or circle, equal or unequal parts, one or two parts shaded",
+      "contrasts": [
+        {
+          "items": [
+            "Q5",
+            "Q6"
+          ],
+          "differs_in": "whether the two parts are equal; both have one of two parts shaded",
+          "rules_out": "MC1"
+        },
+        {
+          "items": [
+            "Q9",
+            "Q7"
+          ],
+          "differs_in": "how many of the four equal parts are shaded: one against two; same circle, same cuts",
+          "rules_out": "'any one shaded part is a half'"
+        },
+        {
+          "items": [
+            "Q7",
+            "Q8"
+          ],
+          "differs_in": "whether the four parts are equal; both circles have two of four parts shaded",
+          "rules_out": "MC1"
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "holds": "circle the letter; four options built from the documented wrong routes",
+      "varies": "a figure to read (Q10, Q12) and a story with no figure (Q11)",
+      "contrasts": []
+    },
+    {
+      "section": "D",
+      "holds": "the learner produces the half or quarter, nothing is pre-shaded",
+      "varies": "rectangle, circle, then a group of eight squares",
+      "contrasts": [],
+      "new_instances": "Q15 moves 'half' from one shape to a group, which the lesson only mentioned."
+    }
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Look and write",
+      "instructions": "What fraction is shaded? Write it in the box.",
+      "items": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "columns": 2
+    },
+    {
+      "id": "B",
+      "title": "Is one half shaded?",
+      "instructions": "Look at the whole shape. Tick Yes or No. Then write why.",
+      "items": [
+        "Q5",
+        "Q6",
+        "Q9",
+        "Q7",
+        "Q8"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Choose the answer",
+      "instructions": "Circle the letter of the correct answer.",
+      "items": [
+        "Q10",
+        "Q11",
+        "Q12",
+        "Q16"
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Draw and shade",
+      "items": [
+        "Q13",
+        "Q14",
+        "Q15"
+      ]
+    }
+  ],
+  "figures": {
+    "F1": {
+      "type": "fraction_bar",
+      "parts": 2,
+      "shaded": [
+        1
+      ],
+      "width_mm": 60,
+      "role": "example",
+      "perceives": "a bar in two equal parts with one shaded: the plainest half"
+    },
+    "F2": {
+      "type": "fraction_circle",
+      "parts": 4,
+      "shaded": [
+        2
+      ],
+      "diameter_mm": 26,
+      "role": "example",
+      "perceives": "a circle in four equal parts with one shaded, so a quarter is met on a different shape from the half"
+    },
+    "F3": {
+      "type": "fraction_bar",
+      "parts": 4,
+      "shaded": [
+        0,
+        1,
+        3
+      ],
+      "width_mm": 60,
+      "role": "sameness_variation",
+      "perceives": "three of four shaded, and not the three on the left, so 'shaded' is not 'shaded from the left'"
+    },
+    "F4": {
+      "type": "fraction_bar",
+      "parts": 4,
+      "shaded": [
+        1,
+        2
+      ],
+      "width_mm": 60,
+      "role": "sameness_variation",
+      "perceives": "two of four shaded in the middle, which is also one half: the same amount under a different name"
+    },
+    "F5": {
+      "type": "fraction_bar",
+      "parts": 2,
+      "shaded": [
+        0
+      ],
+      "width_mm": 70,
+      "role": "example",
+      "perceives": "a bar cut into two equal parts with one shaded — a half, plainly"
+    },
+    "F6": {
+      "type": "fraction_bar",
+      "cuts": [
+        "0.3"
+      ],
+      "shaded": [
+        0
+      ],
+      "width_mm": 70,
+      "role": "minimum_difference",
+      "perceives": "F5 with the cut moved off centre and nothing else changed, so equal parts is the only thing in question"
+    },
+    "F7": {
+      "type": "fraction_circle",
+      "parts": 4,
+      "shaded": [
+        1,
+        3
+      ],
+      "diameter_mm": 26,
+      "role": "example",
+      "perceives": "two of four equal parts shaded, not next to each other, so a half need not be one piece"
+    },
+    "F8": {
+      "type": "fraction_circle",
+      "cuts": [
+        "0.15",
+        "0.5",
+        "0.65"
+      ],
+      "shaded": [
+        1,
+        3
+      ],
+      "diameter_mm": 26,
+      "role": "minimum_difference",
+      "perceives": "F7 with the four cuts made unequal and the same two parts shaded"
+    },
+    "F9": {
+      "type": "fraction_circle",
+      "parts": 4,
+      "shaded": [
+        2
+      ],
+      "diameter_mm": 26,
+      "role": "minimum_difference",
+      "perceives": "F7 with one part shaded instead of two and nothing else changed"
+    },
+    "F10": {
+      "type": "fraction_circle",
+      "parts": 4,
+      "shaded": [
+        3
+      ],
+      "diameter_mm": 26,
+      "role": "example",
+      "perceives": "a circle in four equal parts with one shaded, for the learner to name"
+    },
+    "F12": {
+      "type": "fraction_bar",
+      "parts": 4,
+      "shaded": [
+        0,
+        2,
+        3
+      ],
+      "width_mm": 60,
+      "role": "example",
+      "perceives": "a bar in four equal parts with three shaded, for the learner to name"
+    },
+    "F13": {
+      "type": "fraction_bar",
+      "parts": 1,
+      "shaded": [],
+      "width_mm": 70,
+      "bar_height_mm": 22,
+      "role": "response_surface",
+      "perceives": "a whole bar the learner must cut into two equal parts themselves"
+    },
+    "F14": {
+      "type": "fraction_circle",
+      "parts": 4,
+      "shaded": [],
+      "diameter_mm": 34,
+      "role": "response_surface",
+      "perceives": "a circle already in four equal parts on which the learner shades one"
+    },
+    "F15": {
+      "type": "grid",
+      "rows": 2,
+      "cols": 4,
+      "cell_mm": 11,
+      "role": "response_surface",
+      "perceives": "eight squares from which the learner picks half, so 'half' moves from one shape to a group"
+    }
+  },
+  "items": [
+    {
+      "id": "Q1",
+      "type": "numeric",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "practice",
+      "stem": "What fraction is shaded?",
+      "figure_ids": [
+        "F1"
+      ],
+      "answer": "1/2",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "F1",
+        "fact": "shaded_fraction"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 28
+      },
+      "key_note": "One of two equal parts: [[1/2]]. The shaded half is on the right; that does not change the fraction."
+    },
+    {
+      "id": "Q2",
+      "type": "numeric",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "practice",
+      "stem": "What fraction is shaded?",
+      "figure_ids": [
+        "F2"
+      ],
+      "answer": "1/4",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "F2",
+        "fact": "shaded_fraction"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 28
+      },
+      "key_note": "One of four equal parts: [[1/4]].",
+      "error_notes": [
+        {
+          "probes": "MC2",
+          "looks_like": "Writes 1/3",
+          "means": "counted only the unshaded parts for the bottom number",
+          "respond": "Count all four parts aloud first."
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "type": "numeric",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "practice",
+      "stem": "What fraction is shaded?",
+      "figure_ids": [
+        "F3"
+      ],
+      "answer": "3/4",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "F3",
+        "fact": "shaded_fraction"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 28
+      },
+      "key_note": "Three of four equal parts: [[3/4]]. The shaded parts are not all next to each other; that does not matter.",
+      "error_notes": [
+        {
+          "probes": "MC2",
+          "looks_like": "Writes 3/1",
+          "means": "shaded over unshaded",
+          "respond": "Total parts under the line first."
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "type": "numeric",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "practice",
+      "stem": "What fraction is shaded?",
+      "figure_ids": [
+        "F4"
+      ],
+      "answer": "2/4",
+      "accept": [
+        "1/2"
+      ],
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "F4",
+        "fact": "shaded_fraction"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 28
+      },
+      "key_note": "Two of four equal parts: [[2/4]]. Accept [[1/2]] too; if a learner writes it, ask them to show why the two names fit the same shading.",
+      "uses_concepts": [
+        "K_two_quarters_make_a_half"
+      ]
+    },
+    {
+      "id": "Q5",
+      "type": "true_false",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "practice",
+      "stem": "Is one half of this bar shaded?",
+      "figure_ids": [
+        "F5"
+      ],
+      "answer": "yes",
+      "follow_up": "Write why.",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "F5",
+        "fact": "shaded_fraction",
+        "equals": "1/2"
+      },
+      "key_note": "Yes. Two equal parts, one shaded. A good reason names both: 'two equal parts' and 'one is shaded'.",
+      "follow_up_lines": 2
+    },
+    {
+      "id": "Q6",
+      "type": "true_false",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "stem": "Is one half of this bar shaded?",
+      "figure_ids": [
+        "F6"
+      ],
+      "answer": "no",
+      "follow_up": "Write why.",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "F6",
+        "fact": "shaded_fraction",
+        "equals": "1/2"
+      },
+      "key_note": "No. There are two parts but they are not equal, so neither part is a half.",
+      "error_notes": [
+        {
+          "probes": "MC1",
+          "looks_like": "Ticks Yes and says 'it has two parts'",
+          "means": "counting parts without checking equal size",
+          "respond": "Fold a strip both ways and compare (see MC1)."
+        }
+      ],
+      "follow_up_lines": 2
+    },
+    {
+      "id": "Q7",
+      "type": "true_false",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "gate",
+      "stem": "Is one half of this circle shaded?",
+      "figure_ids": [
+        "F7"
+      ],
+      "answer": "yes",
+      "follow_up": "Write why.",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "F7",
+        "fact": "shaded_fraction",
+        "equals": "1/2"
+      },
+      "key_note": "Yes. Two of four equal parts are shaded, and two quarters make one half. The two shaded parts are not next to each other; that does not change how much is shaded. Learners who say No because 'it is cut in four' need the folding comparison, not more counting.",
+      "follow_up_lines": 2,
+      "uses_concepts": [
+        "K_two_quarters_make_a_half"
+      ]
+    },
+    {
+      "id": "Q8",
+      "type": "true_false",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "stem": "Is one half of this circle shaded?",
+      "figure_ids": [
+        "F8"
+      ],
+      "answer": "no",
+      "follow_up": "Write why.",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "F8",
+        "fact": "shaded_fraction",
+        "equals": "1/2"
+      },
+      "key_note": "No. Two of four parts are shaded, as in Q7, but the four parts are not equal, so two of them are not one half. The count is the same as Q7's; only the cutting changed.",
+      "error_notes": [
+        {
+          "probes": "MC1",
+          "looks_like": "Ticks Yes",
+          "means": "counts two of four parts and never checks that the parts are equal — the same count as Q7 with the equality gone",
+          "respond": "Cut-out comparison: put one part on the other."
+        }
+      ],
+      "follow_up_lines": 2
+    },
+    {
+      "id": "Q9",
+      "type": "true_false",
+      "objective_ids": [
+        "S1",
+        "S2"
+      ],
+      "role": "practice",
+      "stem": "Is one half of this circle shaded?",
+      "figure_ids": [
+        "F9"
+      ],
+      "answer": "no",
+      "follow_up": "Write why.",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "F9",
+        "fact": "shaded_fraction",
+        "equals": "1/2"
+      },
+      "key_note": "No. One of four equal parts is shaded: that is one quarter, not one half. The circle is cut exactly like Q7's, so the only thing that differs is how many parts are shaded.",
+      "follow_up_lines": 2
+    },
+    {
+      "id": "Q10",
+      "type": "mcq",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "gate",
+      "stem": "What fraction of the circle is shaded?",
+      "figure_ids": [
+        "F10"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "[[1/4]]"
+        },
+        {
+          "id": "b",
+          "text": "[[1/3]]",
+          "probes": "MC2"
+        },
+        {
+          "id": "c",
+          "text": "[[4/1]]",
+          "reason": "writes the total on top"
+        },
+        {
+          "id": "d",
+          "text": "[[1/2]]",
+          "reason": "calls any single shaded part a half"
+        }
+      ],
+      "answer": "a",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "F10",
+        "fact": "shaded_fraction"
+      },
+      "key_note": "One of four equal parts: [[1/4]]. Option (b) is the shaded-over-unshaded error. Option (d) is a naming error, not a size one: the child calls any single shaded part a half. Compare with Q5, where the bar really is cut into two equal parts.",
+      "error_notes": [
+        {
+          "looks_like": "Chooses (d) [[1/2]]",
+          "means": "names any one shaded part a half, whatever the number of parts",
+          "respond": "Put F10 next to Q5's bar. Both have one part shaded. Count the parts in each: one of two equal parts is a half, one of four is a quarter. Do not use Q6 here; its two parts are not equal."
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "type": "mcq",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "stem": "Asha and Ravi each have a roti of the same size. Asha eats [[1/2]] of her roti. Ravi eats [[1/4]] of his roti. Who eats more?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ravi",
+          "probes": "MC3"
+        },
+        {
+          "id": "b",
+          "text": "Asha"
+        },
+        {
+          "id": "c",
+          "text": "They eat the same",
+          "reason": "sees 1 on top of both fractions and ignores the bottom number"
+        }
+      ],
+      "answer": "b",
+      "key_note": "Asha. A half of a roti is bigger than a quarter of the same roti. Learners who choose Ravi are reading 4 > 2 (MC3).",
+      "uses_concepts": [
+        "K_half",
+        "K_equal_parts"
+      ]
+    },
+    {
+      "id": "Q12",
+      "type": "mcq",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "gate",
+      "stem": "What fraction of the bar is shaded?",
+      "figure_ids": [
+        "F12"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "[[3/1]]",
+          "probes": "MC2"
+        },
+        {
+          "id": "b",
+          "text": "[[1/4]]",
+          "reason": "counts the unshaded part instead"
+        },
+        {
+          "id": "c",
+          "text": "[[3/4]]"
+        },
+        {
+          "id": "d",
+          "text": "[[4/3]]",
+          "reason": "writes the total on top"
+        }
+      ],
+      "answer": "c",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "F12",
+        "fact": "shaded_fraction"
+      },
+      "key_note": "Three of four equal parts: [[3/4]]."
+    },
+    {
+      "id": "Q13",
+      "type": "draw",
+      "objective_ids": [
+        "S3"
+      ],
+      "role": "production",
+      "stem": "Draw one straight line to cut this rectangle into two equal parts. Shade one half of it.",
+      "figure_ids": [
+        "F13"
+      ],
+      "answer_space": {
+        "kind": "none"
+      },
+      "rubric": "One straight line that gives two matching parts (across the middle, down the middle, or a corner-to-corner diagonal). Exactly one of the two parts shaded. Do not penalise a slightly wobbly line if the two parts are clearly meant to match.",
+      "key_note": "Several correct answers exist. Ask a learner who drew a vertical line whether a horizontal line would also work, and why.",
+      "error_notes": [
+        {
+          "probes": "MC1",
+          "looks_like": "Line well off-centre, one part shaded",
+          "means": "any two pieces count as halves",
+          "respond": "Cut along the line and put the pieces on top of each other."
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "type": "draw",
+      "objective_ids": [
+        "S4"
+      ],
+      "role": "production",
+      "stem": "Shade one quarter of this circle.",
+      "figure_ids": [
+        "F14"
+      ],
+      "answer_space": {
+        "kind": "none"
+      },
+      "rubric": "Exactly one of the four equal parts shaded. Any one part is correct.",
+      "key_note": "If a learner shades two parts, ask what fraction that is, and compare with Q7."
+    },
+    {
+      "id": "Q15",
+      "type": "draw",
+      "objective_ids": [
+        "S5"
+      ],
+      "role": "expansion",
+      "stem": "Look at all 8 squares. Shade one half of them.",
+      "figure_ids": [
+        "F15"
+      ],
+      "answer": "4 squares",
+      "check": {
+        "type": "arithmetic",
+        "expression": "8/2",
+        "unit": "squares"
+      },
+      "answer_space": {
+        "kind": "none"
+      },
+      "rubric": "Any 4 of the 8 squares shaded. They need not be next to each other. If a learner shades half of every square instead, that is half the area but no whole squares: ask how many whole squares are shaded, and let them try again. Do not mark it simply wrong.",
+      "key_note": "Half of 8 squares is 4 squares. This moves 'half' from one shape to a group of things. Expect one whole row (correct) and expect half-of-each-square, which is the interesting answer: it is half the paper but not half the squares.",
+      "uses_concepts": [
+        "K_half"
+      ]
+    },
+    {
+      "id": "Q16",
+      "type": "mcq",
+      "objective_ids": [
+        "S1"
+      ],
+      "uses_concepts": [
+        "K_half",
+        "K_quarter"
+      ],
+      "role": "probe",
+      "stem": "Which is more of the same cake?",
+      "options": [
+        {
+          "id": "a",
+          "text": "One half"
+        },
+        {
+          "id": "b",
+          "text": "One quarter",
+          "probes": "MC3"
+        },
+        {
+          "id": "c",
+          "text": "They are the same",
+          "reason": "sees 1 on top of both and treats the two as equal"
+        }
+      ],
+      "answer": "a",
+      "key_note": "One half. The cake is the same size both times, so more cuts make each piece smaller. A learner who picks (b) here and on Q11 is following a rule, not slipping: 4 is bigger than 2, so a quarter is read as bigger."
+    }
+  ],
+  "key_extras": {
+    "reteach": [
+      {
+        "if": "three or more learners tick Yes for Q6 or Q8",
+        "then": "return to folding: the same strip folded in the middle and off-centre, then folded again to test whether the parts match. Only then redo Q6 and Q8 with a fresh figure."
+      },
+      {
+        "if": "learners write 1/3 for Q2, or 3/1 for Q3, or circle (a) in Q12",
+        "then": "count all parts first and write that number under the line before looking at the shading. Give two new figures and check the bottom number first."
+      },
+      {
+        "if": "learners choose Ravi in Q11",
+        "then": "fold two same-size circles, one in half and one in quarters, and place a half on a quarter. More folds make smaller pieces."
+      }
+    ]
+  },
+  "justifications": {
+    "DUP_STEM": "Same question, new figure each time: the wording stays stable within a section on purpose (DI wording principle).",
+    "ALIGNMENT_UNVERIFIED": "Worked example authored from the teacher's lesson; the key prints the unverified status so a reviewer confirms the chapter before release."
+  },
+  "provenance": {
+    "author": "classroom-worksheet-builder worked example",
+    "created": "2026-09-09",
+    "status": "draft"
+  }
+}

@@ -1,0 +1,1184 @@
+{
+  "spec_version": "1.0",
+  "worksheet_id": "G4_ROUND_NEAREST_TEN_A",
+  "title": "Rounding to the nearest ten",
+  "subtitle": "Practice after the number-line lesson",
+  "grade": 4,
+  "subject": "Mathematics",
+  "language": "en",
+  "purpose": "independent_practice",
+  "time_minutes": 25,
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "curriculum": {
+    "board": "NCERT",
+    "book": "Grade 4 Mathematics textbook",
+    "chapter": "rounding / estimation (confirm chapter name)",
+    "pages": "confirm",
+    "alignment_status": "unverified",
+    "note": "Written from the teacher's number-line lesson; confirm the chapter and pages before release."
+  },
+  "sources": [
+    {
+      "id": "LESSON",
+      "title": "Teacher's number-line rounding lesson (2 periods)",
+      "locator": "class notes, week 11"
+    }
+  ],
+  "preparation": "Two periods marking numbers on a 30-to-40 number line, finding the halfway mark, and saying which ten a number is nearer to. The class agreed the rule for a number that lands exactly halfway: it goes to the higher ten.",
+  "knowledge": [
+    {
+      "id": "K_nearest_ten",
+      "type": "concept",
+      "concept_kind": "relational",
+      "label": "the nearest ten",
+      "meaning": "Of the two tens a number sits between, the one it is closer to on the number line. Closeness is the whole of it; the digits are only how we read the closeness off.",
+      "defining_conditions": [
+        "the number lies between two tens",
+        "one of those two tens is fewer steps away"
+      ],
+      "positive_range": [
+        "numbers just above a ten (41, 72)",
+        "numbers just below a ten (38, 69)",
+        "numbers in the middle-ish (43, 46)",
+        "numbers already ending in 0",
+        "numbers ending in 5"
+      ],
+      "near_nonexamples": [
+        "the ten that comes next, whichever side the number is on",
+        "the ten made by dropping the ones digit",
+        "the nearest hundred"
+      ],
+      "irrelevant_variation": [
+        "how large the number is",
+        "whether it appears in a word problem or on its own"
+      ]
+    },
+    {
+      "id": "K_halfway_rule",
+      "type": "principle",
+      "label": "a number ending in 5 rounds up",
+      "meaning": "A number ending in 5 is the same distance from both tens, so closeness cannot decide. We agree to take the higher ten. This is a stipulation, not something the number line shows."
+    },
+    {
+      "id": "K_number_line",
+      "type": "representation",
+      "label": "number line",
+      "meaning": "A line with the tens marked, where distance along the line stands for how far apart two numbers are. It shows closeness directly, which the digits only stand in for."
+    }
+  ],
+  "objectives": [
+    {
+      "id": "S1",
+      "level": "skill",
+      "response": "produce",
+      "text": "Round a two-digit number to the nearest ten.",
+      "range": "numbers above and below the midpoint; both sides of a ten; numbers in the 20s to the 90s; numbers already ending in 0",
+      "uses_concepts": [
+        "K_nearest_ten",
+        "K_number_line"
+      ]
+    },
+    {
+      "id": "S2",
+      "level": "skill",
+      "response": "produce",
+      "text": "Round a number that ends in 5 to the higher ten.",
+      "range": "5 in the 20s through the 90s, mixed among numbers that do not end in 5",
+      "uses_concepts": [
+        "K_nearest_ten",
+        "K_halfway_rule"
+      ]
+    },
+    {
+      "id": "S3",
+      "level": "skill",
+      "response": "produce",
+      "text": "Round in a word problem, deciding for yourself that rounding is what is needed.",
+      "range": "money, lengths and counts; problems where rounding is wanted and problems where the exact number is wanted",
+      "uses_concepts": [
+        "K_nearest_ten"
+      ]
+    },
+    {
+      "id": "S4",
+      "level": "skill",
+      "response": "produce",
+      "text": "Answer the question that is actually asked, when different kinds of question are mixed together.",
+      "range": "rounding, exact arithmetic and reading a number line, in an order the learner cannot predict",
+      "uses_concepts": [
+        "K_nearest_ten",
+        "K_number_line"
+      ]
+    }
+  ],
+  "instructional_units": [
+    {
+      "id": "U_nearest",
+      "target": "Give the ten a two-digit number is closer to.",
+      "target_kind": "operation",
+      "new_relation": "which ten is nearer is decided by distance, and the digits are only how that distance is read off",
+      "establishes": [
+        "S1"
+      ],
+      "uses_concepts": [
+        "K_nearest_ten",
+        "K_number_line"
+      ],
+      "preskills": [
+        "P1",
+        "P2"
+      ],
+      "phases": [
+        "establish",
+        "expand",
+        "integrate"
+      ],
+      "sections": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "test_items": [
+        "Q5",
+        "Q6",
+        "Q8"
+      ],
+      "note": "A establishes it with the line drawn, B is the same decision with the line gone, C widens the range to three-digit numbers, D puts it among other questions. One capability throughout."
+    },
+    {
+      "id": "U_halfway",
+      "target": "Round a number that ends in 5 to the higher ten.",
+      "target_kind": "conditional",
+      "new_relation": "closeness cannot decide a tie, so a rule is agreed instead: this is a stipulation, not something the number line shows",
+      "establishes": [
+        "S2"
+      ],
+      "uses_concepts": [
+        "K_halfway_rule",
+        "K_nearest_ten"
+      ],
+      "preskills": [
+        "P3",
+        "P2"
+      ],
+      "phases": [
+        "establish",
+        "expand"
+      ],
+      "sections": [
+        "A",
+        "C"
+      ],
+      "test_items": [
+        "Q9"
+      ],
+      "note": "Separate from U_nearest because it is a different kind of new thing: every other case is settled by distance and this one is settled by agreement. Q4H meets it with the line still drawn; Q9 tests it without."
+    },
+    {
+      "id": "U_when_to_round",
+      "target": "Decide for yourself that a word problem calls for rounding.",
+      "target_kind": "discrimination",
+      "new_relation": "rounding is chosen by the question asked, not signalled by the word 'about'",
+      "establishes": [
+        "S3"
+      ],
+      "uses_concepts": [
+        "K_nearest_ten"
+      ],
+      "preskills": [
+        "S1",
+        "P4"
+      ],
+      "phases": [
+        "integrate"
+      ],
+      "sections": [
+        "E"
+      ],
+      "test_items": [
+        "Q15",
+        "Q16"
+      ],
+      "note": "Cannot be established here: deciding when to round needs problems where rounding is wrong as well as right, and this sheet has room for two."
+    },
+    {
+      "id": "U_read_the_question",
+      "target": "Answer the question that is actually asked when kinds of question are mixed.",
+      "target_kind": "discrimination",
+      "new_relation": "the operation is chosen per item rather than carried over from the item before",
+      "establishes": [
+        "S4"
+      ],
+      "uses_concepts": [
+        "K_nearest_ten"
+      ],
+      "preskills": [
+        "S1",
+        "P5",
+        "P6"
+      ],
+      "phases": [
+        "integrate"
+      ],
+      "sections": [
+        "D"
+      ],
+      "test_items": [
+        "Q12",
+        "Q14"
+      ],
+      "note": "This target exists only under interference, so integrate is the only phase it can have. Q12 and Q14 are the items that are not rounding at all."
+    }
+  ],
+  "preskills": [
+    {
+      "id": "P1",
+      "text": "Say which of two marked tens a point on a number line is nearer to.",
+      "taught": "week 11, period 1",
+      "gate_item": "Q1"
+    },
+    {
+      "id": "P2",
+      "text": "Name the ten below and the ten above any two-digit number.",
+      "taught": "week 10",
+      "gate_item": "Q1"
+    },
+    {
+      "id": "P3",
+      "text": "Find the halfway mark between two tens.",
+      "taught": "week 11, period 1"
+    },
+    {
+      "id": "P4",
+      "text": "Say what a short word problem is asking for.",
+      "taught": "throughout"
+    },
+    {
+      "id": "P5",
+      "text": "Add a multiple of ten to a two-digit number.",
+      "taught": "week 8",
+      "gate_item": "Q12"
+    },
+    {
+      "id": "P6",
+      "text": "Halve a multiple of ten.",
+      "taught": "week 9",
+      "gate_item": "Q14"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "MC1",
+      "text": "Drops the ones digit instead of rounding: 34 goes to 30, and so does 37, and so does 35. The rule the child follows is 'cross out the last digit', so the answer is always the ten below.",
+      "source": "author's proposal, not from the teacher's notes; confirm with this class before relying on it",
+      "respond": "Put 37 on the number line with 30 and 40 marked. Ask which ten it is nearer to, and count the gaps: 7 to reach 40, 3 back to 30. Then redo the item and one new one ending in 6 or 7.",
+      "kind": "false_operation",
+      "status": "candidate",
+      "rule": "Rounding to the nearest ten is done by deleting the ones digit, so the answer is always the ten below.",
+      "predicts": [
+        {
+          "item": "Q4",
+          "answer": "30"
+        },
+        {
+          "item": "Q6",
+          "answer": "50"
+        },
+        {
+          "item": "Q9",
+          "answer": "60"
+        }
+      ],
+      "competing_hypotheses": [
+        "the learner is reading the tens digit off correctly but has not been told what to do when the number is past halfway",
+        "the learner cannot place the number between two tens at all, which is a preskill failure rather than a rule"
+      ],
+      "scope_observed": "two-digit numbers with the number line removed",
+      "scope_not_tested": "three-digit numbers, where deleting the ones digit and rounding down agree less often",
+      "induced_by": "teaching that describes rounding as 'look at the last digit' before the learner can see which ten is nearer"
+    },
+    {
+      "id": "MC2",
+      "text": "Always goes to the ten above: 34 goes to 40, 31 goes to 40. The rule the child follows is 'rounding means going up'.",
+      "source": "author's proposal, not from the teacher's notes; confirm with this class before relying on it",
+      "respond": "Mark 31 and 38 on the same line. Ask for each: which ten is nearer? Rounding means nearer, not bigger. Then redo the item and one new one below halfway.",
+      "kind": "misrule",
+      "status": "candidate",
+      "rule": "Rounding always moves up, so every number goes to the ten above whatever its ones digit.",
+      "predicts": [
+        {
+          "item": "Q1",
+          "answer": "40"
+        },
+        {
+          "item": "Q3",
+          "answer": "40"
+        },
+        {
+          "item": "Q5",
+          "answer": "60"
+        }
+      ],
+      "competing_hypotheses": [
+        "the learner has generalised the ends-in-5 rule to every number, which would make this a stipulation carried too far rather than a wrong rule",
+        "the learner is reading 'round' as 'round up' from the wording alone"
+      ],
+      "scope_observed": "two-digit numbers below the halfway mark",
+      "scope_not_tested": "numbers already ending in 0, where the rule predicts a visible error nothing on this sheet checks"
+    }
+  ],
+  "instructions": [
+    "Read each question.",
+    "Write your answer in the box."
+  ],
+  "example_sets": [
+    {
+      "section": "A",
+      "holds": "Every number sits between 30 and 40, and the number line under it shows both tens and the halfway mark.",
+      "varies": "Only the ones digit, so the deciding feature is the only thing that moves.",
+      "contrasts": [
+        {
+          "items": [
+            "Q1",
+            "Q2"
+          ],
+          "differs_in": "the ones digit, 4 against 6, which is the only thing that decides the answer",
+          "rules_out": "MC1"
+        },
+        {
+          "items": [
+            "Q3",
+            "Q4"
+          ],
+          "differs_in": "whether the number is below or above halfway",
+          "rules_out": "MC2"
+        },
+        {
+          "items": [
+            "Q4",
+            "Q4H"
+          ],
+          "differs_in": "whether the number lands exactly on the halfway mark",
+          "rules_out": "MC1"
+        }
+      ],
+      "new_instances": "None of these four numbers was used in the lesson; the lesson worked on 32 and 38.",
+      "target": "U_nearest",
+      "intended_generalisation": "the nearest ten is the one fewer steps away on the line; the ones digit is only how that shows up",
+      "wording": "Round ___ to the nearest ten.",
+      "rules_out": [
+        "MC1",
+        "MC2",
+        "rounding means the ten you can see on the left of the line",
+        "the answer is always the ten the number line starts at"
+      ]
+    },
+    {
+      "section": "B",
+      "holds": "The same question and the same kind of number as section A.",
+      "varies": "Nothing except that the number line is gone; this section exists to find out whether the line was doing the work.",
+      "contrasts": [
+        {
+          "items": [
+            "Q5",
+            "Q6"
+          ],
+          "differs_in": "the ones digit, 3 against 8",
+          "rules_out": "MC1"
+        }
+      ],
+      "new_instances": "New numbers in a new ten, so no answer can be recalled from section A.",
+      "target": "U_nearest",
+      "intended_generalisation": "the same decision as section A, made without the line drawn",
+      "wording": "Round ___ to the nearest ten.",
+      "rules_out": [
+        "MC1",
+        "MC2"
+      ]
+    },
+    {
+      "section": "C",
+      "holds": "The same question, still with no number line.",
+      "varies": "The size of the number, and whether it ends in 5.",
+      "contrasts": [
+        {
+          "items": [
+            "Q8",
+            "Q9"
+          ],
+          "differs_in": "whether the number lands exactly halfway",
+          "rules_out": "MC1"
+        }
+      ],
+      "new_instances": "Three-digit numbers have not appeared before this section.",
+      "target": "U_nearest",
+      "intended_generalisation": "closeness decides for three-digit numbers exactly as for two-digit ones; only the last two digits are in play",
+      "wording": "Round ___ to the nearest ten.",
+      "rules_out": [
+        "MC1",
+        "rounding a three-digit number means rounding to the nearest hundred"
+      ]
+    },
+    {
+      "section": "D",
+      "holds": "Rounding to the nearest ten is still the task in the rounding items.",
+      "varies": "Other questions the class already knows sit between them, so the learner has to notice which question this is.",
+      "contrasts": [
+        {
+          "items": [
+            "Q11",
+            "Q12"
+          ],
+          "differs_in": "one asks for rounding and one asks for the exact total, with the same two numbers",
+          "rules_out": "MC2"
+        }
+      ],
+      "new_instances": "The interleaved items are all from earlier weeks."
+    },
+    {
+      "section": "E",
+      "holds": "The mathematics is the same rounding.",
+      "varies": "Nobody says the word round, and one of the two questions does not want rounding at all.",
+      "contrasts": [
+        {
+          "items": [
+            "Q15",
+            "Q16"
+          ],
+          "differs_in": "whether the question wants about how much or the exact amount",
+          "rules_out": "MC2"
+        }
+      ],
+      "new_instances": "A shopping context that has not appeared on this sheet."
+    }
+  ],
+  "difficulty_plan": {
+    "target": "round a two-digit number to the nearest ten, and know when rounding is what is wanted",
+    "learner_start": "can place a number on a marked number line and can name the ten below and above",
+    "stages": [
+      {
+        "stage": "D1",
+        "section": "A",
+        "demands": {
+          "support": "high",
+          "interference": "none",
+          "similarity": "low",
+          "response": "produce",
+          "variation": "none",
+          "transfer": "none"
+        }
+      },
+      {
+        "stage": "D2",
+        "section": "B",
+        "demands": {
+          "support": "none",
+          "interference": "none",
+          "similarity": "low",
+          "response": "produce",
+          "variation": "none",
+          "transfer": "none"
+        }
+      },
+      {
+        "stage": "D3",
+        "section": "C",
+        "demands": {
+          "support": "none",
+          "interference": "none",
+          "similarity": "low",
+          "response": "produce",
+          "variation": "wide",
+          "transfer": "none"
+        }
+      },
+      {
+        "stage": "D4",
+        "section": "D",
+        "demands": {
+          "support": "none",
+          "interference": "several",
+          "similarity": "low",
+          "response": "produce",
+          "variation": "wide",
+          "transfer": "none"
+        }
+      },
+      {
+        "stage": "D5",
+        "section": "E",
+        "demands": {
+          "support": "none",
+          "interference": "one",
+          "similarity": "low",
+          "response": "produce",
+          "variation": "wide",
+          "transfer": "near"
+        }
+      }
+    ],
+    "scaffolds": [
+      {
+        "id": "SC1",
+        "kind": "representational",
+        "what_it_supports": "seeing which ten the number is nearer to, and seeing a number that lands exactly on the halfway mark, instead of having to picture either",
+        "mechanism": "a number line under each item, with both tens and the halfway mark drawn",
+        "relevant_feature": "the distance from the number to each of the two tens",
+        "misrule_risk": "a learner could read the answer off the nearer printed label without ever comparing the two gaps, so section B repeats the same task with no line at all",
+        "on_items": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4",
+          "Q4H"
+        ],
+        "fades_at": "Q5",
+        "unprompted_test": "Q6"
+      }
+    ],
+    "if_they_fail": [
+      {
+        "at": "D2",
+        "check": "the only thing that changed from section A is that the number line has gone. Ask the same item again and let them draw their own line. If they are right once they draw it, the rounding is there and the picture is what they cannot yet do without.",
+        "then": "give two more with a blank line to fill in themselves, then retry section B."
+      },
+      {
+        "at": "D3",
+        "check": "two things are new here: bigger numbers and numbers ending in 5. Give one three-digit number that does not end in 5, and one two-digit number that does.",
+        "then": "whichever one fails is the one to teach; the other is already there."
+      },
+      {
+        "at": "D4",
+        "check": "the rounding items are the same as section B. If those are right here but the section as a whole is wrong, the problem is noticing which question is which, not rounding.",
+        "then": "put three rounding items together again, then two mixed, then back to section D."
+      },
+      {
+        "at": "D5",
+        "check": "ask the same 47 as a bare 'round 47 to the nearest ten', and give the shopping question again with the word round put back in. If the bare one is right and the shopping one is still wrong, the gap is noticing that rounding is wanted, not the method.",
+        "then": "two more pairs like Q15 and Q16, one wanting about how much and one wanting the exact amount, before retrying section E."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "A",
+      "title": "Use the number line",
+      "instructions": "Round each number to the nearest ten. The number line is there to help.",
+      "items": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q4H"
+      ],
+      "columns": 2
+    },
+    {
+      "id": "B",
+      "title": "Now without the line",
+      "instructions": "Round each number to the nearest ten.",
+      "items": [
+        "Q5",
+        "Q6",
+        "Q7"
+      ],
+      "columns": 2
+    },
+    {
+      "id": "C",
+      "title": "Bigger numbers",
+      "instructions": "Round each number to the nearest ten.",
+      "items": [
+        "Q8",
+        "Q9",
+        "Q10"
+      ],
+      "columns": 2
+    },
+    {
+      "id": "D",
+      "title": "Mixed questions",
+      "instructions": "Answer each question.",
+      "items": [
+        "Q11",
+        "Q12",
+        "Q13",
+        "Q14"
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Use it",
+      "items": [
+        "Q15",
+        "Q16"
+      ],
+      "instructions": "Read each question. They do not all want the same kind of answer."
+    }
+  ],
+  "figures": {
+    "FL1": {
+      "type": "number_line",
+      "min": 30,
+      "max": 40,
+      "step": 1,
+      "labels": [
+        "30",
+        "35",
+        "40"
+      ],
+      "points": [
+        {
+          "value": 34,
+          "label": "34"
+        }
+      ],
+      "width_mm": 78,
+      "role": "prompt",
+      "perceives": "which ten the number is nearer to, as a distance along the line rather than a digit to inspect; it is the number-line scaffold SC1 and comes off at Q5"
+    },
+    "FL2": {
+      "type": "number_line",
+      "min": 30,
+      "max": 40,
+      "step": 1,
+      "labels": [
+        "30",
+        "35",
+        "40"
+      ],
+      "points": [
+        {
+          "value": 36,
+          "label": "36"
+        }
+      ],
+      "width_mm": 78,
+      "role": "prompt",
+      "perceives": "which ten the number is nearer to, as a distance along the line rather than a digit to inspect; it is the number-line scaffold SC1 and comes off at Q5"
+    },
+    "FL3": {
+      "type": "number_line",
+      "min": 30,
+      "max": 40,
+      "step": 1,
+      "labels": [
+        "30",
+        "35",
+        "40"
+      ],
+      "points": [
+        {
+          "value": 31,
+          "label": "31"
+        }
+      ],
+      "width_mm": 78,
+      "role": "prompt",
+      "perceives": "which ten the number is nearer to, as a distance along the line rather than a digit to inspect; it is the number-line scaffold SC1 and comes off at Q5"
+    },
+    "FL4": {
+      "type": "number_line",
+      "min": 30,
+      "max": 40,
+      "step": 1,
+      "labels": [
+        "30",
+        "35",
+        "40"
+      ],
+      "points": [
+        {
+          "value": 38,
+          "label": "38"
+        }
+      ],
+      "width_mm": 78,
+      "role": "prompt",
+      "perceives": "which ten the number is nearer to, as a distance along the line rather than a digit to inspect; it is the number-line scaffold SC1 and comes off at Q5"
+    },
+    "FL5": {
+      "type": "number_line",
+      "min": 30,
+      "max": 40,
+      "step": 1,
+      "labels": [
+        "30",
+        "35",
+        "40"
+      ],
+      "points": [
+        {
+          "value": 35,
+          "label": "35"
+        }
+      ],
+      "width_mm": 78,
+      "role": "prompt",
+      "perceives": "which ten the number is nearer to, as a distance along the line rather than a digit to inspect; it is the number-line scaffold SC1 and comes off at Q5"
+    }
+  },
+  "items": [
+    {
+      "id": "Q1",
+      "type": "numeric",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "practice",
+      "stem": "Round 34 to the nearest ten.",
+      "figure_ids": [
+        "FL1"
+      ],
+      "answer": "30",
+      "check": {
+        "type": "arithmetic",
+        "expression": "floor((34+5)/10)*10"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 26
+      },
+      "key_note": "34 is 4 past the lower ten and 6 short of the higher one, so it is nearer the lower ten.",
+      "error_notes": [
+        {
+          "probes": "MC2",
+          "looks_like": "Writes 40",
+          "means": "treats rounding as going up",
+          "respond": "Count the gaps on the printed line: 4 back, 6 forward."
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "type": "numeric",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "stem": "Round 36 to the nearest ten.",
+      "figure_ids": [
+        "FL2"
+      ],
+      "answer": "40",
+      "check": {
+        "type": "arithmetic",
+        "expression": "floor((36+5)/10)*10"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 26
+      },
+      "key_note": "Only the ones digit changed from the item before it. A learner who wrote the lower ten for both is dropping the ones digit rather than comparing.",
+      "error_notes": [
+        {
+          "probes": "MC1",
+          "looks_like": "Writes 30, the same as the item before",
+          "means": "crossing out the last digit instead of comparing the gaps",
+          "respond": "Count the gaps aloud on the printed line: 6 forward, 4 back."
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "type": "numeric",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "practice",
+      "stem": "Round 31 to the nearest ten.",
+      "figure_ids": [
+        "FL3"
+      ],
+      "answer": "30",
+      "check": {
+        "type": "arithmetic",
+        "expression": "floor((31+5)/10)*10"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 26
+      },
+      "key_note": "Just past the lower ten.",
+      "error_notes": [
+        {
+          "probes": "MC2",
+          "kind": "candidate_misrule",
+          "looks_like": "Writes 40",
+          "means": "every number is being sent to the ten above, whatever the ones digit",
+          "respond": "Ask which ten is nearer and count the steps both ways before naming it."
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "type": "numeric",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "stem": "Round 38 to the nearest ten.",
+      "figure_ids": [
+        "FL4"
+      ],
+      "answer": "40",
+      "check": {
+        "type": "arithmetic",
+        "expression": "floor((38+5)/10)*10"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 26
+      },
+      "key_note": "Paired with the item before it: below halfway, then above halfway, same line.",
+      "error_notes": [
+        {
+          "probes": "MC2",
+          "looks_like": "Writes the higher ten for both this and the item before",
+          "means": "always going up",
+          "respond": "Ask which ten each one is NEARER to, pointing at both gaps."
+        },
+        {
+          "probes": "MC1",
+          "kind": "false_operation",
+          "looks_like": "Writes 30",
+          "means": "the ones digit is being deleted rather than the nearer ten chosen; 38 is past halfway",
+          "respond": "Mark 38 between 30 and 40 and count the steps each way."
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "type": "numeric",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "gate",
+      "stem": "Round 53 to the nearest ten.",
+      "answer": "50",
+      "check": {
+        "type": "arithmetic",
+        "expression": "floor((53+5)/10)*10"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 26
+      },
+      "key_note": "The first item with no number line. If section A was right and this is wrong, the line was doing the work; let the learner draw their own before reteaching the rule.",
+      "error_notes": [
+        {
+          "probes": "MC2",
+          "kind": "candidate_misrule",
+          "looks_like": "Writes 60",
+          "means": "every number is being sent to the ten above, whatever the ones digit",
+          "respond": "Ask which ten is nearer and count the steps both ways before naming it."
+        }
+      ]
+    },
+    {
+      "id": "Q6",
+      "type": "numeric",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "stem": "Round 58 to the nearest ten.",
+      "answer": "60",
+      "check": {
+        "type": "arithmetic",
+        "expression": "floor((58+5)/10)*10"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 26
+      },
+      "key_note": "Same pair as the first section, one ten higher and with no picture.",
+      "error_notes": [
+        {
+          "probes": "MC1",
+          "looks_like": "Writes the lower ten here and for the item before",
+          "means": "dropping the ones digit",
+          "respond": "Draw the line together, mark the halfway point, and count both gaps."
+        }
+      ]
+    },
+    {
+      "id": "Q7",
+      "type": "numeric",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "practice",
+      "stem": "Round 71 to the nearest ten.",
+      "answer": "70",
+      "check": {
+        "type": "arithmetic",
+        "expression": "floor((71+5)/10)*10"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 26
+      },
+      "key_note": "Just past the lower ten, without a picture."
+    },
+    {
+      "id": "Q8",
+      "type": "numeric",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "practice",
+      "stem": "Round 247 to the nearest ten.",
+      "answer": "250",
+      "check": {
+        "type": "arithmetic",
+        "expression": "floor((247+5)/10)*10"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 30
+      },
+      "key_note": "The hundreds digit does not take part. The question is still which ten it sits between: 240 and 250."
+    },
+    {
+      "id": "Q9",
+      "type": "numeric",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "gate",
+      "stem": "Round 65 to the nearest ten.",
+      "answer": "70",
+      "check": {
+        "type": "arithmetic",
+        "expression": "floor((65+5)/10)*10"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 26
+      },
+      "key_note": "Exactly halfway, and the first one with no reminder printed above it. The class rule is that halfway goes to the higher ten.",
+      "error_notes": [
+        {
+          "probes": "MC1",
+          "looks_like": "Writes the lower ten",
+          "means": "either dropping the ones digit, or forgetting the halfway rule",
+          "respond": "Ask what is special about this number first. If they say it is halfway, it is the rule they have lost, not the comparing."
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "type": "numeric",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "practice",
+      "stem": "Round 182 to the nearest ten.",
+      "answer": "180",
+      "check": {
+        "type": "arithmetic",
+        "expression": "floor((182+5)/10)*10"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 30
+      },
+      "key_note": "Just past the lower ten, three digits."
+    },
+    {
+      "id": "Q11",
+      "type": "numeric",
+      "objective_ids": [
+        "S1",
+        "S4"
+      ],
+      "role": "review",
+      "stem": "Round 46 to the nearest ten.",
+      "answer": "50",
+      "check": {
+        "type": "arithmetic",
+        "expression": "floor((46+5)/10)*10"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 26
+      },
+      "key_note": "Paired with the next item: the same numbers, a different question."
+    },
+    {
+      "id": "Q12",
+      "type": "numeric",
+      "objective_ids": [
+        "S4"
+      ],
+      "role": "probe",
+      "stem": "What is 46 **add** 20?",
+      "answer": "66",
+      "check": {
+        "type": "arithmetic",
+        "expression": "46+20"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 26
+      },
+      "key_note": "Not a rounding question. A learner who rounds here is answering the section they think they are in rather than the question in front of them.",
+      "error_notes": [
+        {
+          "probes": "MC2",
+          "looks_like": "Writes a ten",
+          "means": "still in rounding mode",
+          "respond": "Ask them to read the question aloud and say what it asks for."
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "type": "numeric",
+      "objective_ids": [
+        "S1",
+        "S4"
+      ],
+      "role": "review",
+      "stem": "Round 145 to the nearest ten.",
+      "answer": "150",
+      "check": {
+        "type": "arithmetic",
+        "expression": "floor((145+5)/10)*10"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 30
+      },
+      "key_note": "Three digits and a halfway number, mixed in with questions that are not rounding at all."
+    },
+    {
+      "id": "Q14",
+      "type": "numeric",
+      "objective_ids": [
+        "S4"
+      ],
+      "role": "review",
+      "stem": "What is half of 60?",
+      "answer": "30",
+      "check": {
+        "type": "arithmetic",
+        "expression": "60/2"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 26
+      },
+      "key_note": "From an earlier week. It is here so that rounding is not the only thing on the page."
+    },
+    {
+      "id": "Q15",
+      "type": "numeric",
+      "objective_ids": [
+        "S3"
+      ],
+      "role": "expansion",
+      "marks": 1,
+      "stem": "A pencil costs 47 rupees. Meera tells her mother about how much it cost. She says it to the nearest ten rupees. What should she say?",
+      "answer": "50 rupees",
+      "check": {
+        "type": "arithmetic",
+        "expression": "floor((47+5)/10)*10",
+        "unit": "rupees"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 34
+      },
+      "key_note": "Nobody says the word round. Paired with the next item, which uses the same price and wants the exact amount."
+    },
+    {
+      "id": "Q4H",
+      "type": "numeric",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "gate",
+      "stem": "Round 35 to the nearest ten.",
+      "figure_ids": [
+        "FL5"
+      ],
+      "answer": "40",
+      "check": {
+        "type": "arithmetic",
+        "expression": "floor((35+5)/10)*10"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 26
+      },
+      "key_note": "35 lands exactly on the halfway mark. The class rule is that it goes to the higher ten. This is the only halfway number the learner meets with the line still there; Q9 asks for the same thing without it.",
+      "error_notes": [
+        {
+          "probes": "MC1",
+          "looks_like": "Writes the lower ten",
+          "means": "dropping the ones digit, or not recognising a halfway number",
+          "respond": "Point at the mark: it is neither nearer nor further. Our rule sends it up."
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "type": "numeric",
+      "objective_ids": [
+        "S3"
+      ],
+      "role": "probe",
+      "stem": "A pencil costs 47 rupees. Meera buys two pencils. She pays the exact amount. How much does she pay?",
+      "answer": "94 rupees",
+      "check": {
+        "type": "arithmetic",
+        "expression": "47*2",
+        "unit": "rupees"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 34
+      },
+      "key_note": "Rounding is wrong here. A learner who answers 90 or 100 is rounding because the sheet is about rounding, not because the question asked for it.",
+      "error_notes": [
+        {
+          "probes": "MC2",
+          "looks_like": "Writes a ten",
+          "means": "rounded because the page is a rounding page",
+          "respond": "Read both questions side by side and ask which one says about how much."
+        }
+      ]
+    }
+  ],
+  "key_extras": {
+    "reteach": [
+      {
+        "if": "section A is right and section B is wrong for several learners",
+        "then": "the number line was doing the work. Teach drawing the line from memory: mark the ten below, the ten above, the halfway point, then the number."
+      },
+      {
+        "if": "a learner writes the lower ten every time",
+        "then": "they are crossing out the ones digit. Use the 34 and 36 pair from section A and count both gaps aloud."
+      },
+      {
+        "if": "a learner writes the higher ten every time",
+        "then": "they read rounding as going up. Use the 31 and 38 pair and ask which ten is nearer each time."
+      }
+    ],
+    "notes": "Record the first answer before helping. Section B is the one to look at first: it is the only place that shows whether the learner can round without the picture."
+  },
+  "justifications": {
+    "ALIGNMENT_UNVERIFIED": "Worked example written from the teacher's lesson; the key prints the unverified status so a reviewer confirms the chapter before release."
+  },
+  "provenance": {
+    "author": "classroom-worksheet-builder worked example (difficulty and scaffolding)",
+    "created": "2026-09-11",
+    "status": "draft"
+  }
+}

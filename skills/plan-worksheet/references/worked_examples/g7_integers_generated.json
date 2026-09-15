@@ -1,0 +1,550 @@
+{
+  "spec_version": "1.0",
+  "worksheet_id": "G7_INTEGERS_ADD_SUB",
+  "title": "Adding and subtracting integers",
+  "subtitle": "Homework",
+  "grade": 7,
+  "subject": "Mathematics",
+  "language": "en",
+  "purpose": "homework",
+  "time_minutes": 20,
+  "show_marks": true,
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "curriculum": {
+    "board": "NCERT",
+    "book": "Grade 7 Mathematics textbook",
+    "chapter": "Integers (confirm chapter number)",
+    "pages": "confirm",
+    "alignment_status": "unverified",
+    "note": "Template example: every item regenerates with new numbers for parallel sets. Confirm the chapter before release."
+  },
+  "sources": [
+    {
+      "id": "LESSON",
+      "title": "Number-line lessons on adding and subtracting integers",
+      "locator": "teacher's plan, week 3"
+    }
+  ],
+  "preparation": "Two lessons using the number line: adding a negative as a jump to the left; subtracting a negative as the opposite of adding it (a jump to the right). Learners have done guided items with the teacher recording first attempts.",
+  "knowledge": [
+    {
+      "id": "K_integer",
+      "type": "concept",
+      "concept_kind": "class",
+      "label": "integer",
+      "meaning": "A whole number together with its direction: above zero, below zero, or zero itself. The sign is part of the number, not an instruction to do something.",
+      "defining_conditions": [
+        "a whole number",
+        "a direction from zero given by the sign"
+      ],
+      "positive_range": [
+        "positive integers",
+        "negative integers",
+        "zero",
+        "written with and without brackets"
+      ],
+      "near_nonexamples": [
+        "a fraction such as −1/2",
+        "the minus that means subtract",
+        "the size of a number with its sign dropped"
+      ],
+      "irrelevant_variation": [
+        "how large the number is",
+        "whether it is written +5 or 5"
+      ]
+    },
+    {
+      "id": "K_number_line_jumps",
+      "type": "representation",
+      "label": "jumps on the number line",
+      "meaning": "Adding a positive integer is a jump to the right and adding a negative one a jump to the left; where you land is the answer. The line makes the direction visible instead of remembered."
+    },
+    {
+      "id": "K_subtract_a_negative",
+      "type": "principle",
+      "label": "subtracting a negative adds",
+      "meaning": "a − (−b) gives the same result as a + b. Taking away a step to the left leaves you further to the right."
+    }
+  ],
+  "objectives": [
+    {
+      "id": "S1",
+      "level": "skill",
+      "response": "produce",
+      "text": "Add two integers with different signs.",
+      "range": "the positive larger and the negative larger; the negative written first and second; answers above zero, below zero and at zero",
+      "uses_concepts": [
+        "K_integer",
+        "K_number_line_jumps"
+      ]
+    },
+    {
+      "id": "S2",
+      "level": "skill",
+      "response": "produce",
+      "text": "Subtract a negative integer.",
+      "range": "a positive minus a negative and a negative minus a negative; mixed among plain additions so the form must be read",
+      "uses_concepts": [
+        "K_integer",
+        "K_subtract_a_negative"
+      ]
+    },
+    {
+      "id": "S3",
+      "level": "skill",
+      "response": "construct",
+      "text": "Show an integer sum as jumps on the number line.",
+      "range": "jumps to the left and to the right; starting above and below zero; crossing zero and not crossing it",
+      "uses_concepts": [
+        "K_number_line_jumps",
+        "K_integer"
+      ]
+    },
+    {
+      "id": "S4",
+      "level": "skill",
+      "response": "name",
+      "text": "Read the result of a jump on the number line.",
+      "range": "landing above zero, below zero and on zero",
+      "uses_concepts": [
+        "K_number_line_jumps",
+        "K_integer"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "MC1",
+      "text": "Adds the two sizes and ignores the signs: 5 + (−3) becomes 8.",
+      "source": "teacher observation",
+      "respond": "Back to the number line: start at 5, a negative means a jump to the left. Count the jump. Then redo the item and one new one."
+    },
+    {
+      "id": "MC2",
+      "text": "Subtracting a negative is done as subtracting a positive: 7 − (−2) becomes 5.",
+      "source": "teacher observation",
+      "respond": "Show 7 − 2 and 7 − (−2) side by side on the number line; subtracting a negative undoes a left jump, so it moves right."
+    },
+    {
+      "id": "MC3",
+      "text": "Believes that adding a negative number always gives a negative answer.",
+      "source": "teacher observation",
+      "respond": "Compare 5 + (−3) and 3 + (−5) on the number line. The answer's sign depends on which number is bigger in size, not on there being a minus."
+    }
+  ],
+  "instructions": [
+    "Show your working where there is a box.",
+    "Write the sign of every answer."
+  ],
+  "example_sets": [
+    {
+      "section": "A",
+      "holds": "two integers with different signs, an answer with a sign",
+      "varies": "which addend is negative, whether the answer is positive or negative, a number line or a temperature story",
+      "contrasts": [],
+      "new_instances": "This section is shuffled between parallel sets, so no pair is relied on to sit side by side; the contrast is in section B."
+    },
+    {
+      "section": "B",
+      "holds": "the same two-number layout with an unknown, four options built from the documented wrong routes",
+      "varies": "the operation only: adding a negative, then subtracting a negative (numbers are drawn separately per item)",
+      "contrasts": [
+        {
+          "items": [
+            "Q3",
+            "Q4"
+          ],
+          "differs_in": "adding −b against subtracting −b",
+          "rules_out": "MC2"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Work it out",
+      "items": [
+        "Q1",
+        "Q2",
+        "Q5",
+        "Q6"
+      ],
+      "shuffle": true
+    },
+    {
+      "id": "B",
+      "title": "Choose",
+      "instructions": "Circle the letter of the correct answer.",
+      "items": [
+        "Q3",
+        "Q4",
+        "Q7"
+      ]
+    }
+  ],
+  "figures": {
+    "F5": {
+      "type": "number_line",
+      "min": -10,
+      "max": 10,
+      "step": 1,
+      "labels": "every:2",
+      "points": [
+        {
+          "value": "{a}",
+          "label": "start"
+        }
+      ],
+      "width_mm": 130,
+      "role": "response_surface",
+      "perceives": "the jump the learner draws: its direction and where it lands are the answer"
+    }
+  },
+  "items": [
+    {
+      "id": "Q1",
+      "type": "numeric",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "practice",
+      "marks": 1,
+      "generator": {
+        "vars": {
+          "a": [
+            4,
+            9
+          ],
+          "b": [
+            1,
+            8
+          ]
+        },
+        "constraints": [
+          "a != b"
+        ]
+      },
+      "stem": "Find {a} + (−{b}).",
+      "answer": "{auto}",
+      "check": {
+        "type": "arithmetic",
+        "expression": "{a} - {b}"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 30
+      },
+      "key_note": "Adding −{b} is a jump of {b} to the left from {a}.",
+      "error_notes": [
+        {
+          "probes": "MC1",
+          "looks_like": "Writes {= a + b}",
+          "means": "sizes added, signs ignored",
+          "respond": "Number-line jump to the left."
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "type": "numeric",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "marks": 1,
+      "generator": {
+        "vars": {
+          "a": [
+            2,
+            9
+          ],
+          "b": [
+            2,
+            9
+          ]
+        },
+        "constraints": [
+          "a != b",
+          "b > a"
+        ]
+      },
+      "stem": "Find (−{a}) + {b}.",
+      "answer": "{auto}",
+      "check": {
+        "type": "arithmetic",
+        "expression": "-{a} + {b}"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 30
+      },
+      "key_note": "Start at −{a}, jump {b} to the right. The answer is positive because {b} is bigger in size than {a}.",
+      "error_notes": [
+        {
+          "probes": "MC3",
+          "looks_like": "Writes {= -(b - a)}",
+          "means": "expects a negative answer because a negative number is involved",
+          "respond": "Compare with the number line; the bigger size decides the sign."
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "type": "mcq",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "gate",
+      "marks": 1,
+      "generator": {
+        "vars": {
+          "a": [
+            3,
+            9
+          ],
+          "b": [
+            1,
+            9
+          ]
+        },
+        "constraints": [
+          "a > b"
+        ]
+      },
+      "stem": "{a} + (−{b}) = ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{= a - b}"
+        },
+        {
+          "id": "b",
+          "text": "{= a + b}",
+          "probes": "MC1"
+        },
+        {
+          "id": "c",
+          "text": "{= -(a + b)}",
+          "probes": "MC3"
+        },
+        {
+          "id": "d",
+          "text": "{= b - a}",
+          "reason": "correct size, wrong sign: subtracted the bigger from the smaller"
+        }
+      ],
+      "answer": "a",
+      "check": {
+        "type": "arithmetic",
+        "expression": "{a} - {b}"
+      },
+      "key_note": "{a} − {b} = {= a - b}. (b) added the sizes; (c) made the answer negative because a minus appeared; (d) reversed the subtraction."
+    },
+    {
+      "id": "Q4",
+      "type": "mcq",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "gate",
+      "marks": 1,
+      "generator": {
+        "vars": {
+          "a": [
+            1,
+            9
+          ],
+          "b": [
+            1,
+            9
+          ]
+        },
+        "constraints": [
+          "a != b"
+        ]
+      },
+      "stem": "{a} − (−{b}) = ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{= a - b}",
+          "probes": "MC2"
+        },
+        {
+          "id": "b",
+          "text": "{= -(a + b)}",
+          "reason": "two minus signs read as 'make it negative'"
+        },
+        {
+          "id": "c",
+          "text": "{= a + b}"
+        },
+        {
+          "id": "d",
+          "text": "{= b - a}",
+          "reason": "reversed subtraction"
+        }
+      ],
+      "answer": "c",
+      "check": {
+        "type": "arithmetic",
+        "expression": "{a} + {b}"
+      },
+      "key_note": "Subtracting −{b} is the same as adding {b}: {a} + {b} = {= a + b}."
+    },
+    {
+      "id": "Q5",
+      "type": "numeric",
+      "objective_ids": [
+        "S3",
+        "S4"
+      ],
+      "role": "production",
+      "marks": 2,
+      "generator": {
+        "vars": {
+          "a": [
+            -3,
+            5
+          ],
+          "b": [
+            2,
+            6
+          ]
+        }
+      },
+      "stem": "Start at {a}. Jump {b} steps to the left. Draw the jump on the number line. Where do you land?",
+      "figure_ids": [
+        "F5"
+      ],
+      "answer": "{auto}",
+      "check": {
+        "type": "arithmetic",
+        "expression": "{a} - {b}"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 30
+      },
+      "key_note": "An arrow from {a} to {= a - b}, pointing left. One mark for the jump drawn correctly, one for the landing number with its sign."
+    },
+    {
+      "id": "Q6",
+      "type": "show_work",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "expansion",
+      "marks": 2,
+      "generator": {
+        "vars": {
+          "a": [
+            1,
+            6
+          ],
+          "b": [
+            4,
+            12
+          ]
+        },
+        "constraints": [
+          "b > a"
+        ]
+      },
+      "stem": "At noon the temperature in Shimla was {a}°C. By night it fell by {b} degrees. What was the temperature at night?",
+      "answer": "{= a - b} °C",
+      "check": {
+        "type": "arithmetic",
+        "expression": "{a} - {b}",
+        "unit": "°C"
+      },
+      "answer_space": {
+        "kind": "box",
+        "height_mm": 30
+      },
+      "key_note": "{a} − {b} = {= a - b}. The answer is below zero, so the sign matters: −{= b - a} °C.",
+      "error_notes": [
+        {
+          "probes": "MC1",
+          "looks_like": "Writes {= a + b} °C or {= b - a} °C without the sign",
+          "means": "sizes handled, sign lost",
+          "respond": "Number line with 0 marked; a fall of {b} from {a} crosses zero."
+        }
+      ]
+    },
+    {
+      "id": "Q7",
+      "type": "numeric",
+      "objective_ids": [
+        "S2"
+      ],
+      "uses_concepts": [
+        "K_subtract_a_negative",
+        "K_integer"
+      ],
+      "role": "probe",
+      "generator": {
+        "vars": {
+          "a": [
+            2,
+            9
+          ],
+          "b": [
+            2,
+            9
+          ]
+        },
+        "constraints": [
+          "a != b",
+          "a != 2*b",
+          "b != 2*a"
+        ]
+      },
+      "stem": "Find (−{a}) − (−{b}).",
+      "answer": "{auto}",
+      "check": {
+        "type": "arithmetic",
+        "expression": "-{a} + {b}"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 24
+      },
+      "key_note": "Taking away a left jump moves you right, so this is (−{a}) + {b} = {= b - a}. A learner who writes {= -a - b} has subtracted as if the second number were positive — the same rule that picks (a) on Q4, and two items following one rule is a pattern rather than a slip.",
+      "error_notes": [
+        {
+          "probes": "MC2",
+          "looks_like": "Writes {= -a - b}",
+          "kind": "candidate_misrule",
+          "means": "subtracting a negative is being done as subtracting a positive, exactly as on Q4",
+          "respond": "Put (−{a}) − {b} and (−{a}) − (−{b}) side by side on the number line and walk both."
+        }
+      ]
+    }
+  ],
+  "key_extras": {
+    "reteach": [
+      {
+        "if": "learners choose (b) in Q3 or add the sizes in Q1",
+        "then": "number-line jumps to the left with the start point marked; three guided items before returning to independent work."
+      },
+      {
+        "if": "learners choose (a) in Q4",
+        "then": "side-by-side contrast: 7 − 2 and 7 − (−2), both on one number line."
+      }
+    ],
+    "notes": "This sheet regenerates: run make_variants.py to produce Sets A and B with different numbers and shuffled option order for neighbouring learners."
+  },
+  "justifications": {
+    "ALIGNMENT_UNVERIFIED": "Template example; confirm the chapter before release."
+  },
+  "provenance": {
+    "author": "classroom-worksheet-builder worked example",
+    "created": "2026-09-09",
+    "status": "draft"
+  }
+}

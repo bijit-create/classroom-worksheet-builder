@@ -1,0 +1,78 @@
+{
+  "spec_version": "1.0",
+  "worksheet_id": "G4_TOPIC_SHORTNAME_A",
+  "title": "Title the learner sees",
+  "subtitle": "Practice sheet 1",
+  "grade": 4,
+  "subject": "Mathematics",
+  "language": "en",
+  "purpose": "independent_practice",
+  "time_minutes": 20,
+  "show_marks": false,
+  "page": {"size": "A4", "orientation": "portrait"},
+  "learner_fields": ["Name", "Class", "Date"],
+  "curriculum": {
+    "board": "NCERT",
+    "book": "book name and grade",
+    "chapter": "chapter",
+    "section": "",
+    "pages": "pages you actually opened",
+    "alignment_status": "unverified",
+    "note": "Set verified_by_user only after a person has checked the page."
+  },
+  "sources": [
+    {"id": "SRC1", "title": "what it is", "locator": "where to find it"}
+  ],
+  "preparation": "What was taught before this sheet, in one or two sentences.",
+  "objectives": [
+    {"id": "LO1", "text": "What the learner will do (write, decide, shade, name...).", "skill_codes": []}
+  ],
+  "misconceptions": [
+    {"id": "MC1", "text": "The full belief behind the shorthand.", "source": "Content Master / teacher", "respond": "What the teacher does when it shows: model, test the item, return to the task."}
+  ],
+  "instructions": ["Read each question.", "Write your answer in the box."],
+  "preskills": [
+    {"text": "What the learner must already be able to do for this sheet (one line each).", "taught": "where it was taught", "gate_item": "Q1"}
+  ],
+  "example_sets": [
+    {"section": "A",
+     "holds": "What every item in this section keeps the same (the question, the figure type, the numbers...).",
+     "varies": "What changes on purpose across the items (orientation, position, which sign, number first or second...).",
+     "contrasts": [
+       {"items": ["Q1", "Q2"], "differs_in": "the ONE deciding feature these two neighbours differ in", "rules_out": "MC1"}
+     ],
+     "new_instances": "Why no item is the taught example with a new letter."}
+  ],
+  "sections": [
+    {"id": "A", "title": "Section title", "instructions": "One-line instruction for the section.", "items": ["Q1", "Q2"], "columns": 1}
+  ],
+  "figures": {
+    "F1": {"type": "fraction_bar", "parts": 4, "shaded": [1, 3], "width_mm": 70}
+  },
+  "items": [
+    {
+      "id": "Q1", "type": "numeric", "objective_ids": ["LO1"], "role": "practice", "difficulty": "core",
+      "stem": "What fraction is shaded?", "figure_ids": ["F1"],
+      "answer": "2/4", "accept": ["1/2"],
+      "check": {"type": "figure_fact", "figure_id": "F1", "fact": "shaded_fraction"},
+      "answer_space": {"kind": "inline", "width_mm": 30},
+      "key_note": "Two of four equal parts. Accept 1/2 and ask the learner to show why both names fit."
+    },
+    {
+      "id": "Q2", "type": "mcq", "objective_ids": ["LO1"], "role": "probe", "difficulty": "core",
+      "stem": "Which is bigger: [[1/2]] or [[1/4]] of the same roti?",
+      "options": [
+        {"id": "a", "text": "[[1/4]]", "probes": "MC1"},
+        {"id": "b", "text": "[[1/2]]"},
+        {"id": "c", "text": "They are the same", "reason": "sees 1 on top of both and ignores the bottom number"}
+      ],
+      "answer": "b",
+      "key_note": "Half of the same roti is bigger than a quarter of it. Learners who choose (a) are reading 4 > 2."
+    }
+  ],
+  "key_extras": {
+    "reteach": [{"if": "three or more learners choose (a) in Q2", "then": "fold two same-size circles and place a half on a quarter."}]
+  },
+  "justifications": {},
+  "provenance": {"author": "your name", "created": "YYYY-MM-DD", "status": "draft"}
+}

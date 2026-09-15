@@ -1,0 +1,14 @@
+{
+  "name": "classroom-worksheet-tools",
+  "description": "Tools for teachers to create and review clear, printable classroom worksheets.",
+  "owner": {
+    "name": "bijit-create"
+  },
+  "plugins": [
+    {
+      "name": "classroom-worksheet-builder",
+      "source": "./",
+      "description": "Create printable school worksheets, check existing questions, and make different versions. Includes a separate teacher answer key with explanations and next steps."
+    }
+  ]
+}

@@ -1,0 +1,715 @@
+{
+  "spec_version": "1.0",
+  "worksheet_id": "G5_EVS_WATER_STATES_A",
+  "title": "Water: solid, liquid, gas",
+  "subtitle": "Revision sheet",
+  "grade": 5,
+  "subject": "Environmental Studies",
+  "language": "en",
+  "purpose": "revision",
+  "time_minutes": 30,
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "curriculum": {
+    "board": "NCERT",
+    "book": "Grade 5 EVS textbook",
+    "chapter": "chapter on water and its changes (confirm)",
+    "pages": "confirm",
+    "alignment_status": "unverified",
+    "note": "Written from the teacher's two lessons; confirm the chapter before release. Vocabulary follows the lessons: solid, liquid, gas, water vapour, melt, freeze, evaporate, condense."
+  },
+  "sources": [
+    {
+      "id": "LESSONS",
+      "title": "Two class demonstrations: ice melting in a bowl; wet cloth drying; drops forming on a cold steel glass",
+      "locator": "teacher's plan, week 9"
+    }
+  ],
+  "preparation": "Two lessons with demonstrations: ice melting in a bowl, a wet cloth drying on the window sill, drops forming on the outside of a cold steel glass. The words solid, liquid, gas, water vapour, melt, freeze, evaporate and condense were used and written on the board.",
+  "knowledge": [
+    {
+      "id": "K_state",
+      "type": "concept",
+      "concept_kind": "class",
+      "label": "state of water",
+      "meaning": "Which of three forms the same water is in — solid, liquid or gas. It is the same water throughout; only the form changes.",
+      "defining_conditions": [
+        "the substance is water",
+        "it is in one of solid, liquid or gas form"
+      ],
+      "positive_range": [
+        "ice in a tray and ice on a pond",
+        "water in a glass, in a river, in a wet cloth",
+        "water vapour in the air, and in the breath on a cold morning"
+      ],
+      "near_nonexamples": [
+        "a dry cloth (no water present)",
+        "steam you can see, which is tiny drops of liquid, not the gas",
+        "cold, which is not a state"
+      ],
+      "irrelevant_variation": [
+        "how much water there is",
+        "where it is",
+        "whether you can see it"
+      ]
+    },
+    {
+      "id": "K_change_of_state",
+      "type": "concept",
+      "concept_kind": "relational",
+      "label": "change of state",
+      "meaning": "Water moving from one state to another. A change is named by the pair of states it goes between and by the direction, so it always has a from and a to.",
+      "defining_conditions": [
+        "a starting state",
+        "a different finishing state",
+        "the same water throughout"
+      ],
+      "positive_range": [
+        "melting (solid to liquid)",
+        "freezing (liquid to solid)",
+        "evaporation (liquid to gas)",
+        "condensation (gas to liquid)",
+        "slow changes and fast ones"
+      ],
+      "near_nonexamples": [
+        "water being poured from one cup to another (place changes, state does not)",
+        "water being drunk",
+        "a puddle spreading"
+      ],
+      "irrelevant_variation": [
+        "how long it takes",
+        "how much water",
+        "indoors or outdoors"
+      ]
+    },
+    {
+      "id": "K_water_is_conserved",
+      "type": "principle",
+      "label": "the water does not disappear",
+      "meaning": "When water dries up it changes to a gas and moves into the air. It is still there and still water; it is only in a form you cannot see."
+    },
+    {
+      "id": "K_heating_cooling_drives_change",
+      "type": "principle",
+      "label": "heating and cooling drive the changes",
+      "meaning": "Melting and evaporation need heating; freezing and condensation need cooling. The direction of the change follows the direction of the heat."
+    }
+  ],
+  "objectives": [
+    {
+      "id": "S1",
+      "level": "skill",
+      "response": "name",
+      "text": "Name the state of water shown in an everyday example.",
+      "range": "all three states; water you can see and water you cannot; examples indoors and outdoors; an example with no water in it at all",
+      "uses_concepts": [
+        "K_state"
+      ]
+    },
+    {
+      "id": "S2",
+      "level": "skill",
+      "response": "name",
+      "text": "Name the change of state described in an everyday event.",
+      "range": "all four changes; the change named from what is seen, not from the word being given",
+      "uses_concepts": [
+        "K_change_of_state",
+        "K_state"
+      ]
+    },
+    {
+      "id": "S3",
+      "level": "skill",
+      "response": "name",
+      "text": "Give the two states a named change of state goes between.",
+      "range": "all four changes; the from given and the to asked for, and the other way round",
+      "uses_concepts": [
+        "K_change_of_state",
+        "K_state"
+      ]
+    },
+    {
+      "id": "S4",
+      "level": "skill",
+      "response": "choice",
+      "text": "Say whether heating or cooling causes a named change of state.",
+      "range": "all four changes; the two heating changes and the two cooling changes mixed",
+      "uses_concepts": [
+        "K_heating_cooling_drives_change",
+        "K_change_of_state"
+      ]
+    },
+    {
+      "id": "COMP1",
+      "level": "competency",
+      "response": "explain",
+      "text": "Explain an everyday observation by working out for yourself which change of state accounts for it.",
+      "requires": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "range": "observations where water appears (drops on a cold glass) and where it seems to vanish (a drying puddle, a drying cloth); no change named in the question",
+      "uses_concepts": [
+        "K_change_of_state",
+        "K_water_is_conserved",
+        "K_heating_cooling_drives_change"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "MC1",
+      "text": "Water that evaporates has disappeared; it has stopped existing.",
+      "source": "teacher observation",
+      "respond": "Cover a wet plate with a clear glass bowl in the sun. Drops collect inside the bowl. Ask: where did these come from? The water went into the air and came back."
+    },
+    {
+      "id": "MC2",
+      "text": "The drops on the outside of a cold glass leaked out from the water inside.",
+      "source": "teacher observation",
+      "respond": "Use a sealed cold bottle: drops still form outside. Put a warm bottle next to it: no drops. Ask which one the air's water vapour turned to drops on, and why."
+    },
+    {
+      "id": "MC3",
+      "text": "Ice and water vapour are different substances from water.",
+      "source": "teacher observation",
+      "respond": "One cup of water: freeze it, melt it, boil a little and catch the vapour as drops on a cold lid. Same water, three states. Name each state as it appears."
+    },
+    {
+      "id": "MC4",
+      "text": "The white cloud above boiling water is water vapour.",
+      "source": "author's proposal, not from the teacher's notes; confirm with this class before relying on it",
+      "respond": "Look just above the spout: the clear gap is the vapour, which we cannot see. The white cloud is tiny drops that have already cooled and condensed. Vapour is invisible."
+    }
+  ],
+  "instructions": [
+    "Read each question carefully.",
+    "Use our lesson words: solid, liquid, gas, melt, freeze, evaporate, condense."
+  ],
+  "example_sets": [
+    {
+      "section": "B",
+      "holds": "an everyday event in one sentence, one blank for the name of the change",
+      "varies": "the starting state, the end state, and whether heat or cold causes it",
+      "contrasts": [
+        {
+          "items": [
+            "Q2",
+            "Q3"
+          ],
+          "differs_in": "the end state: liquid you can see (melting) against vapour you cannot (evaporating); only Q3 invites 'disappears'",
+          "rules_out": "MC1"
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "holds": "an everyday scene with a named child, four options of the same length and form",
+      "varies": "cold glass, wet shirt, boiling kettle; condensation, evaporation, the gas state",
+      "contrasts": [
+        {
+          "items": [
+            "Q6",
+            "Q7"
+          ],
+          "differs_in": "the direction of the change: vapour becoming drops on a cold surface, then water becoming vapour in the sun",
+          "rules_out": "MC2 (Q6) and MC1 (Q7): the same water, two directions"
+        }
+      ]
+    },
+    {
+      "section": "E",
+      "holds": "explain a puzzle about water appearing or disappearing, in two or three lines",
+      "varies": "water leaving (the puddle) and water arriving (the cold bottle)",
+      "contrasts": [
+        {
+          "items": [
+            "Q9",
+            "Q10"
+          ],
+          "differs_in": "which way the water goes: into the air, then out of the air",
+          "rules_out": "MC1"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Match",
+      "instructions": "Write the letter of the matching example in the bracket.",
+      "items": [
+        "Q1"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Fill in the blanks",
+      "items": [
+        "Q2",
+        "Q3",
+        "Q4"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Complete the table",
+      "items": [
+        "Q5"
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Choose the best answer",
+      "instructions": "Circle the letter.",
+      "items": [
+        "Q6",
+        "Q7",
+        "Q8"
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Explain",
+      "items": [
+        "Q9",
+        "Q10"
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Sort",
+      "items": [
+        "Q11"
+      ]
+    }
+  ],
+  "figures": {},
+  "items": [
+    {
+      "id": "Q1",
+      "type": "match",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "warmup",
+      "stem": "Match each state of water with an example.",
+      "left": [
+        "Solid",
+        "Liquid",
+        "Gas"
+      ],
+      "right": [
+        "water vapour in the air",
+        "an ice cube",
+        "water in a glass",
+        "a dry cloth"
+      ],
+      "answer": [
+        [
+          "Solid",
+          "an ice cube"
+        ],
+        [
+          "Liquid",
+          "water in a glass"
+        ],
+        [
+          "Gas",
+          "water vapour in the air"
+        ]
+      ],
+      "key_note": "(d) a dry cloth matches nothing; it is there so the last match is not free. A learner who pairs Gas with 'a dry cloth' may think dryness is a state of water; ask where the water went."
+    },
+    {
+      "id": "Q2",
+      "type": "fill_blank",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "practice",
+      "stem": "When ice is heated, it ____ and becomes water.",
+      "stem_alt": "बर्फ को गर्म करने पर वह ____ जाती है और पानी बन जाती है।",
+      "answer": [
+        "melts"
+      ],
+      "accept": [
+        "melt",
+        "melting",
+        "पिघल"
+      ],
+      "key_note": "melts. Heating changes solid to liquid."
+    },
+    {
+      "id": "Q3",
+      "type": "fill_blank",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "practice",
+      "stem": "The water in a wet cloth slowly ____ into the air. We **cannot** see it go.",
+      "answer": [
+        "evaporates"
+      ],
+      "accept": [
+        "evaporate",
+        "goes",
+        "turns into water vapour"
+      ],
+      "key_note": "evaporates. Liquid water becomes water vapour, a gas we cannot see.",
+      "error_notes": [
+        {
+          "probes": "MC1",
+          "looks_like": "Writes 'disappears' or 'vanishes'",
+          "means": "water thought to stop existing",
+          "respond": "Covered-plate demonstration (MC1)."
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "type": "fill_blank",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "practice",
+      "stem": "When water is put in a freezer, it ____ and becomes ice.",
+      "answer": [
+        "freezes"
+      ],
+      "accept": [
+        "freeze",
+        "freezing"
+      ],
+      "key_note": "freezes. Cooling changes liquid to solid."
+    },
+    {
+      "id": "Q5",
+      "type": "table_fill",
+      "objective_ids": [
+        "S3",
+        "S4"
+      ],
+      "role": "gate",
+      "stem": "Fill in the empty cells.",
+      "table": {
+        "headers": [
+          "Change",
+          "From",
+          "To",
+          "Heating or cooling?"
+        ],
+        "rows": [
+          [
+            "Melting",
+            "solid",
+            null,
+            null
+          ],
+          [
+            "Freezing",
+            null,
+            "solid",
+            null
+          ],
+          [
+            "Evaporation",
+            "liquid",
+            null,
+            null
+          ],
+          [
+            "Condensation",
+            "gas",
+            null,
+            null
+          ]
+        ],
+        "col_widths_mm": [
+          34,
+          30,
+          30,
+          40
+        ]
+      },
+      "answer": [
+        [
+          "Melting",
+          "solid",
+          "liquid",
+          "heating"
+        ],
+        [
+          "Freezing",
+          "liquid",
+          "solid",
+          "cooling"
+        ],
+        [
+          "Evaporation",
+          "liquid",
+          "gas",
+          "heating"
+        ],
+        [
+          "Condensation",
+          "gas",
+          "liquid",
+          "cooling"
+        ]
+      ],
+      "key_note": "Accept 'warming' for heating. A learner who writes 'gas' for condensation's To column has reversed the change; ask them to act it out with the cold-glass demonstration.",
+      "error_notes": [
+        {
+          "probes": "MC3",
+          "looks_like": "Writes 'ice' or 'steam' in the From/To columns instead of a state",
+          "means": "names a thing, not a state; may see ice as a different substance",
+          "respond": "Same-water demonstration (MC3)."
+        }
+      ]
+    },
+    {
+      "id": "Q6",
+      "type": "mcq",
+      "objective_ids": [
+        "S2",
+        "COMP1"
+      ],
+      "role": "probe",
+      "stem": "Meera leaves a steel glass of cold water on the table. Soon there are drops on the **outside** of the glass. Where do the drops come from?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Water from inside leaks out through the steel.",
+          "probes": "MC2"
+        },
+        {
+          "id": "b",
+          "text": "Water vapour from the air cools on the glass."
+        },
+        {
+          "id": "c",
+          "text": "The cold glass makes new water.",
+          "reason": "cold seen as creating water rather than changing its state"
+        },
+        {
+          "id": "d",
+          "text": "Rain fell on the glass.",
+          "reason": "reaches for any known source of water drops"
+        }
+      ],
+      "answer": "b",
+      "key_note": "Water vapour in the air touches the cold glass, cools and condenses into drops. Steel does not leak.",
+      "uses_concepts": [
+        "K_change_of_state"
+      ]
+    },
+    {
+      "id": "Q7",
+      "type": "mcq",
+      "objective_ids": [
+        "S2",
+        "COMP1"
+      ],
+      "role": "probe",
+      "stem": "Ravi hangs a wet shirt in the sun. After two hours it is dry. What happened to the water?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It went into the air as water vapour."
+        },
+        {
+          "id": "b",
+          "text": "It disappeared. It is gone.",
+          "probes": "MC1"
+        },
+        {
+          "id": "c",
+          "text": "It soaked deeper into the cloth.",
+          "reason": "water thought to hide inside the cloth"
+        },
+        {
+          "id": "d",
+          "text": "It turned into air.",
+          "probes": "MC3"
+        }
+      ],
+      "answer": "a",
+      "key_note": "The water evaporated: it became water vapour and mixed with the air. It still exists. (d) confuses water vapour with air itself.",
+      "uses_concepts": [
+        "K_water_is_conserved"
+      ]
+    },
+    {
+      "id": "Q8",
+      "type": "mcq",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "stem": "Which of these is water in the **gas** state?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ice in a tray",
+          "reason": "solid"
+        },
+        {
+          "id": "b",
+          "text": "Rain drops",
+          "reason": "liquid"
+        },
+        {
+          "id": "c",
+          "text": "Water vapour in the air"
+        },
+        {
+          "id": "d",
+          "text": "The white cloud above a boiling kettle",
+          "probes": "MC4"
+        }
+      ],
+      "answer": "c",
+      "key_note": "Water vapour is the gas state and is invisible. The white cloud is tiny liquid drops that have already condensed."
+    },
+    {
+      "id": "Q9",
+      "type": "long_answer",
+      "objective_ids": [
+        "S2",
+        "COMP1"
+      ],
+      "role": "production",
+      "stem": "Asha says: 'The puddle dried up. The water is gone for ever.' Is she right? Explain what happened to the water.",
+      "answer_space": {
+        "kind": "lines",
+        "lines": 3
+      },
+      "rubric": "Not right. The water evaporated into the air as water vapour; it still exists and can come back as drops or rain. Full credit needs both: evaporation named (or described) and 'still exists / went into the air'.",
+      "key_note": "Look for the word 'gone' or 'disappeared' used as an explanation; that is MC1.",
+      "error_notes": [
+        {
+          "probes": "MC1",
+          "looks_like": "Agrees with Asha",
+          "means": "evaporation understood as ceasing to exist",
+          "respond": "Covered-plate demonstration."
+        }
+      ],
+      "uses_concepts": [
+        "K_water_is_conserved"
+      ]
+    },
+    {
+      "id": "Q10",
+      "type": "long_answer",
+      "objective_ids": [
+        "S2",
+        "COMP1"
+      ],
+      "role": "production",
+      "stem": "Drops form on the outside of a cold bottle. They do **not** form on a warm bottle. Why? Use the word condensation.",
+      "answer_space": {
+        "kind": "lines",
+        "lines": 3
+      },
+      "rubric": "Water vapour in the air cools when it touches the cold bottle and condenses into drops. The warm bottle does not cool the vapour, so no drops. Must place the source of the water in the air, not inside the bottle.",
+      "key_note": "An answer that says the cold bottle 'sweats' or 'leaks' is MC2 even if it uses the word condensation.",
+      "error_notes": [
+        {
+          "probes": "MC2",
+          "looks_like": "Says the water came from inside the bottle",
+          "means": "condensation misread as leaking",
+          "respond": "Sealed cold bottle versus warm bottle."
+        }
+      ],
+      "uses_concepts": [
+        "K_change_of_state",
+        "K_heating_cooling_drives_change"
+      ]
+    },
+    {
+      "id": "Q11",
+      "type": "classify",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "review",
+      "stem": "Write each example in the correct column.",
+      "categories": [
+        "Solid",
+        "Liquid",
+        "Gas"
+      ],
+      "elements": [
+        "ice cube",
+        "water vapour",
+        "rain",
+        "snow",
+        "dew drops",
+        "hail",
+        "water from a tap",
+        "the white cloud above a kettle"
+      ],
+      "answer": {
+        "Solid": [
+          "ice cube",
+          "snow",
+          "hail"
+        ],
+        "Liquid": [
+          "rain",
+          "dew drops",
+          "water from a tap",
+          "the white cloud above a kettle"
+        ],
+        "Gas": [
+          "water vapour"
+        ]
+      },
+      "key_note": "Only one example is a gas; learners who put 'dew drops' under Gas because dew 'appears from the air' need the condensation idea: dew is liquid that condensed. The white cloud above a kettle is liquid: tiny drops that have already cooled. A learner who puts it under Gas here and chose (d) on Q8 is applying one rule twice.",
+      "error_notes": [
+        {
+          "probes": "MC3",
+          "looks_like": "Puts snow or hail outside all columns, saying they are not water",
+          "means": "different-substance idea",
+          "respond": "Melt a little snow or hail in the hand."
+        },
+        {
+          "probes": "MC4",
+          "looks_like": "Puts 'the white cloud above a kettle' under Gas",
+          "kind": "candidate_misrule",
+          "means": "the cloud is being read as the gas itself, the same rule as choosing (d) on Q8",
+          "respond": "Look just above the spout: the clear gap is the gas. The white starts where it has cooled back to drops."
+        }
+      ]
+    }
+  ],
+  "key_extras": {
+    "reteach": [
+      {
+        "if": "several learners choose (b) in Q7 or agree with Asha in Q9",
+        "then": "run the covered-plate demonstration and collect the drops; ask the class to say where the water went and where it came back from."
+      },
+      {
+        "if": "several learners choose (a) in Q6 or write 'leaks' in Q10",
+        "then": "sealed cold bottle next to a warm bottle; drops on one only."
+      },
+      {
+        "if": "Q5 has 'gas' in the To column for condensation",
+        "then": "act the table out: one learner is the water, the class calls heating or cooling, the learner changes state."
+      }
+    ]
+  },
+  "justifications": {
+    "ALIGNMENT_UNVERIFIED": "Written from the teacher's lessons; the key prints the unverified status so the chapter is confirmed before release."
+  },
+  "provenance": {
+    "author": "classroom-worksheet-builder worked example",
+    "created": "2026-09-09",
+    "status": "draft"
+  }
+}

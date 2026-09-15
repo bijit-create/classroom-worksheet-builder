@@ -1,0 +1,1001 @@
+{
+  "spec_version": "1.0",
+  "worksheet_id": "G8_ALG_IDENTITIES_MISLABELLED",
+  "title": "Algebraic identities",
+  "subtitle": "Revision after all four identities have been taught",
+  "grade": 8,
+  "subject": "Mathematics",
+  "language": "en",
+  "purpose": "revision",
+  "time_minutes": 35,
+  "show_marks": false,
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "curriculum": {
+    "board": "NCERT",
+    "book": "Mathematics, Grade 8",
+    "chapter": "Algebraic Expressions and Identities",
+    "section": "Standard identities: (a+b)², (a-b)², a²-b², (x+a)(x+b)",
+    "pages": "not verified against a supplied chapter PDF",
+    "alignment_status": "unverified",
+    "note": "No chapter PDF was supplied; the chapter location is general curriculum knowledge. A teacher should confirm the page and the textbook's wording of each identity before printing."
+  },
+  "sources": [
+    {
+      "id": "ERIC1",
+      "title": "Common Errors in Algebraic Expressions: A Quantitative Study (Class 8 identities)",
+      "locator": "https://files.eric.ed.gov/fulltext/EJ1264037.pdf — located by web search, abstract read, not read in full"
+    },
+    {
+      "id": "FOIL1",
+      "title": "Common FOIL mistakes (teaching blog)",
+      "locator": "https://www.foilcalculator.com/blog/common-foil-mistakes — located by web search"
+    },
+    {
+      "id": "TOI",
+      "title": "Engelmann & Carnine, Theory of Instruction: difference and sameness principles (ch.4), stipulation (ch.2), expanded teaching (ch.15)",
+      "locator": "DI LLM Production Kit concept register, cards DI07, DI08, DI09, DI14, DI23"
+    }
+  ],
+  "preparation": "All four identities have been taught and each has been practised on its own. This is the first sheet where they are mixed, so the learner has to decide which identity fits before expanding. Signed-number addition and squaring a monomial were taught earlier in the year and are checked in the first two items.",
+  "preskills": [
+    {
+      "text": "Add two integers with different signs, e.g. −4 + 9",
+      "taught": "Integers, earlier this year",
+      "gate_item": "G1"
+    },
+    {
+      "text": "Square a monomial with a coefficient, e.g. (2a)² = 4a²",
+      "taught": "Exponents, earlier this year",
+      "gate_item": "G2"
+    },
+    {
+      "text": "Multiply two integers with different signs, e.g. 4 × (−9)",
+      "taught": "Integers, earlier this year",
+      "gate_item": "G3"
+    },
+    {
+      "text": "Recognise 25, 36, 49 as squares of 5, 6, 7",
+      "taught": "Squares and square roots, earlier this year"
+    },
+    {
+      "text": "Split a number about a round one: 103 = 100 + 3, 48 = 50 − 2",
+      "taught": "Mental arithmetic, throughout"
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K_identity",
+      "type": "concept",
+      "concept_kind": "class",
+      "label": "identity",
+      "meaning": "An identity is an equation which is true for all values of the variable.",
+      "defining_conditions": [
+        "it is an equation",
+        "it is true for all values"
+      ],
+      "positive_range": [
+        "identities with any letters",
+        "identities with large numbers",
+        "identities in three variables",
+        "trigonometric identities"
+      ],
+      "near_nonexamples": [
+        "a fraction",
+        "a triangle",
+        "a bar chart"
+      ],
+      "irrelevant_variation": [
+        "the font",
+        "the page it is printed on"
+      ]
+    },
+    {
+      "id": "K_table",
+      "type": "concept",
+      "concept_kind": "class",
+      "label": "the identity table",
+      "meaning": "The list of the four identities as printed in the textbook.",
+      "defining_conditions": [
+        "it lists four identities"
+      ],
+      "positive_range": [
+        "the table in the book",
+        "the table copied into a notebook"
+      ],
+      "near_nonexamples": [
+        "a multiplication table",
+        "a timetable"
+      ],
+      "irrelevant_variation": [
+        "the order of the rows"
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "id": "LO1",
+      "level": "learning_outcome",
+      "text": "Expand products using algebraic identities.",
+      "source": "Chapter 9 title, and the majority of the chapter's exercises"
+    },
+    {
+      "id": "S1",
+      "level": "skill",
+      "response": "produce",
+      "text": "Apply algebraic identities to solve problems.",
+      "range": "all types of questions from the chapter",
+      "uses_concepts": [
+        "K_identity"
+      ],
+      "preskills": [
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    {
+      "id": "S2",
+      "level": "skill",
+      "response": "produce",
+      "text": "Use the property that (a+b)(a−b) = a² − b².",
+      "range": "questions of this type",
+      "uses_concepts": [
+        "K_identity"
+      ]
+    },
+    {
+      "id": "S3",
+      "level": "skill",
+      "response": "name",
+      "text": "Read the identity table.",
+      "range": "the four rows of the table",
+      "uses_concepts": [
+        "K_table"
+      ]
+    },
+    {
+      "id": "S4",
+      "level": "skill",
+      "response": "produce",
+      "text": "Add two integers with different signs.",
+      "range": "either sign larger; both orders",
+      "uses_concepts": []
+    },
+    {
+      "id": "S5",
+      "level": "skill",
+      "response": "produce",
+      "text": "Square a term that has a coefficient.",
+      "range": "coefficients 2 to 9",
+      "uses_concepts": []
+    },
+    {
+      "id": "S6",
+      "level": "skill",
+      "response": "produce",
+      "text": "Multiply a positive number by a negative one.",
+      "range": "either factor negative",
+      "uses_concepts": []
+    },
+    {
+      "id": "S7",
+      "level": "skill",
+      "response": "produce",
+      "text": "Find products of numbers near a multiple of ten.",
+      "range": "numbers near a multiple of ten",
+      "uses_concepts": [
+        "K_identity"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "MC_LIN",
+      "text": "Believes a power distributes over a sum or difference: (a±b)² = a²±b². The same overgeneralised rule gives √(a+b)=√a+√b. It is a stable rule, not a slip: it predicts the same wrong answer for any a and b.",
+      "source": "algebra-education literature (ERIC1); the citation was located by web search and not read in full, so treat this as documented in general, not curriculum-specific",
+      "respond": "Write (a+b)(a+b) and multiply term by term on the board, ticking off all four products. Show the two middle terms are equal and add to 2ab. Test the missed item, then a new pair with different numbers."
+    },
+    {
+      "id": "MC_ROTE",
+      "text": "Pastes a memorised template without reading the sign: writes a²+2ab+b² for (a-b)², or adds the sizes of a and b for the x-coefficient in (x+a)(x+b) (13 for -4 and 9). A stable belief that the sign does not travel, not a slip.",
+      "source": "sign-blind template errors in binomial expansion (FOIL1, teaching blog located by web search); not from this school's own records",
+      "respond": "Put (a+b)² and (a-b)² side by side with the same a and b and ask which sign the middle term takes, and why. For (x+a)(x+b), underline the sign in front of each number before adding them. Test the missed item, then a new pair with a negative term."
+    },
+    {
+      "id": "MC_CONF",
+      "text": "Confuses a²-b² with (a-b)²: expects a middle term when expanding (a+b)(a-b), or writes (a-b)² as the factorisation of a²-b². A stable confusion between the two 'two-square' identities.",
+      "source": "algebra-education literature (ERIC1); see the note on MC_LIN",
+      "respond": "Expand (a-b)² and (a+b)(a-b) side by side with the same a and b: in one the middle terms are equal and add, in the other they are opposite and cancel. Test the missed item, then a new pair."
+    }
+  ],
+  "instructions": [
+    "Work on your own.",
+    "Show your working where the question asks for it.",
+    "Read each question carefully: the four identities are mixed."
+  ],
+  "example_sets": [
+    {
+      "section": "G",
+      "holds": "one-step checks of what the sheet leans on; nothing about the identities themselves",
+      "varies": "signed addition, squaring a monomial, signed multiplication",
+      "contrasts": [],
+      "new_instances": "Gates, not teaching: a wrong answer here says which later items to discount, not what to reteach about identities."
+    },
+    {
+      "section": "A",
+      "holds": "the letter x, the number 3, the first bracket (x+3) from A3 on, the instruction 'Expand', one column",
+      "varies": "one thing at a time: the sign between the terms (A1→A2), one bracket squared against two brackets with opposite signs (A2→A3), the size of the second number (A3→A4)",
+      "contrasts": [
+        {
+          "items": [
+            "A1",
+            "A2"
+          ],
+          "differs_in": "the sign between the terms",
+          "rules_out": "MC_ROTE"
+        },
+        {
+          "items": [
+            "A2",
+            "A3"
+          ],
+          "differs_in": "one bracket squared against two brackets with opposite signs (the note shows that (a-b)² means (a-b)(a-b))",
+          "rules_out": "MC_CONF"
+        },
+        {
+          "items": [
+            "A3",
+            "A4"
+          ],
+          "differs_in": "only the second number: −3 (the opposite of 3) becomes −5",
+          "rules_out": "'a product of two brackets never has a middle term'"
+        }
+      ],
+      "new_instances": "The recall note uses m and 2; no item repeats it with a new letter."
+    },
+    {
+      "section": "B",
+      "holds": "the instruction 'Expand' with no hint of which identity applies; one column so neighbours sit under each other",
+      "varies": "the letter, a coefficient on the letter, number first or second, two letters, both numbers negative, and one product that is not an identity at all",
+      "contrasts": [
+        {
+          "items": [
+            "B2",
+            "B3"
+          ],
+          "differs_in": "only the second number: −7 (the opposite of 7) becomes −9; same letter y, same 7",
+          "rules_out": "MC_CONF"
+        },
+        {
+          "items": [
+            "B3",
+            "B4"
+          ],
+          "differs_in": "only the letter in the second bracket: y becomes z, so the first terms no longer match",
+          "rules_out": "'any two brackets can be expanded with an identity'"
+        }
+      ],
+      "new_instances": "No item in B has the same numbers as an item in A; B4 is a negative example, not one of the four identities; B7 is the only product whose constant comes from two negatives."
+    },
+    {
+      "section": "C",
+      "holds": "the expansion or product is given; the learner supplies what produced it",
+      "varies": "square of a sum (C1), the difference of squares in both directions (C2, C3), then the square of a difference with the same 6 (C4)",
+      "contrasts": [
+        {
+          "items": [
+            "C3",
+            "C4"
+          ],
+          "differs_in": "whether there is a middle term: x²−36 against x²−12x+36, the same 6 in both",
+          "rules_out": "MC_CONF"
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "holds": "a named classmate's worked answer to judge, the same follow-up each time; D1 and D2 judge the same expression (2p+5)²",
+      "varies": "whether the claim is right (D2) or wrong (D1, D3); which identity (D3)",
+      "contrasts": [
+        {
+          "items": [
+            "D1",
+            "D2"
+          ],
+          "differs_in": "only whether the middle term 20p is there: Ravi drops it, Meera keeps it",
+          "rules_out": "MC_LIN"
+        }
+      ],
+      "new_instances": "One claim is correct, so 'always tick No' fails."
+    },
+    {
+      "section": "E",
+      "holds": "a product to find without long multiplication; the split into 100±k or 50±k is not given",
+      "varies": "a square (E1), then a product of two different numbers (E2)",
+      "contrasts": []
+    }
+  ],
+  "sections": [
+    {
+      "id": "G",
+      "title": "Before you start",
+      "instructions": "Three quick ones.",
+      "items": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "columns": 3
+    },
+    {
+      "id": "A",
+      "title": "Same numbers, different identity",
+      "instructions": "Expand each expression. Each one differs from the one before it in one way.",
+      "items": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "columns": 1,
+      "note": {
+        "title": "Recall",
+        "text": "(a+b)^{2} = a^{2}+2ab+b^{2}. (a-b)^{2} = a^{2}-2ab+b^{2}, and (a-b)^{2} means (a-b)(a-b). (a+b)(a-b) = a^{2}-b^{2}. (x+a)(x+b) = x^{2}+(a+b)x+ab. Example: (m+2)^{2} = m^{2}+4m+4."
+      }
+    },
+    {
+      "id": "B",
+      "title": "Which identity? Expand.",
+      "instructions": "Expand each expression. Decide first which identity fits, if any.",
+      "items": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ],
+      "columns": 1
+    },
+    {
+      "id": "C",
+      "title": "Work it backwards",
+      "items": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Right or wrong? Show why",
+      "items": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Choose an identity and use it",
+      "instructions": "Do **not** use long multiplication. Show your working.",
+      "items": [
+        "E1",
+        "E2"
+      ],
+      "page_break_before": true
+    }
+  ],
+  "items": [
+    {
+      "id": "G1",
+      "type": "numeric",
+      "objective_ids": [
+        "S4"
+      ],
+      "role": "gate",
+      "difficulty": "support",
+      "stem": "Find −4 + 9.",
+      "answer": "5",
+      "check": {
+        "type": "arithmetic",
+        "expression": "-4+9"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 25
+      },
+      "key_note": "5. A learner who writes 13 or −13 will get A4, B3, B7 and D3 wrong for a reason that has nothing to do with the identities: teach signed addition first."
+    },
+    {
+      "id": "G2",
+      "type": "short_answer",
+      "objective_ids": [
+        "S5"
+      ],
+      "role": "gate",
+      "difficulty": "support",
+      "stem": "Find (2a)^{2}.",
+      "answer": "4a^{2}",
+      "accept": [
+        "4a²"
+      ],
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 25
+      },
+      "key_note": "4a²: both the 2 and the a are squared. A learner who writes 2a² will get B1 wrong for the same reason, not because of the identity."
+    },
+    {
+      "id": "G3",
+      "type": "numeric",
+      "objective_ids": [
+        "S6"
+      ],
+      "role": "gate",
+      "difficulty": "support",
+      "stem": "Find 4 × (−9).",
+      "answer": "−36",
+      "check": {
+        "type": "arithmetic",
+        "expression": "4*(-9)"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 25
+      },
+      "key_note": "−36. A learner who writes 36 will get the constant wrong in B3, B7 and D3 for a reason that is not the identity."
+    },
+    {
+      "id": "A1",
+      "type": "short_answer",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "practice",
+      "difficulty": "core",
+      "stem": "Expand (x+3)^{2}.",
+      "answer": "x^{2}+6x+9",
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 45
+      },
+      "key_note": "x²+6x+9. Middle term 2(x)(3)=6x.",
+      "error_notes": [
+        {
+          "probes": "MC_LIN",
+          "looks_like": "Writes x²+9",
+          "means": "believes the square distributes over the sum",
+          "respond": "See MC_LIN."
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "type": "short_answer",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "difficulty": "core",
+      "stem": "Expand (x-3)^{2}.",
+      "answer": "x^{2}-6x+9",
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 45
+      },
+      "key_note": "x²-6x+9. Only the sign of the middle term changes from A1; if a learner gets A1 right and A2 wrong, the sign is what they have not learnt.",
+      "error_notes": [
+        {
+          "probes": "MC_ROTE",
+          "looks_like": "Writes x²+6x+9 (same as A1)",
+          "means": "pasted the (a+b)² template without reading the sign",
+          "respond": "See MC_ROTE."
+        },
+        {
+          "probes": "MC_LIN",
+          "looks_like": "Writes x²-9",
+          "means": "believes the square distributes over the difference",
+          "respond": "See MC_LIN."
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "type": "short_answer",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "difficulty": "core",
+      "stem": "Expand (x+3)(x-3).",
+      "answer": "x^{2}-9",
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 45
+      },
+      "key_note": "x²-9. The two middle terms +3x and -3x cancel. Compare with A2, where they are equal and add.",
+      "error_notes": [
+        {
+          "probes": "MC_CONF",
+          "looks_like": "Writes x²-6x+9 (same as A2)",
+          "means": "treats two brackets with opposite signs like a squared bracket",
+          "respond": "See MC_CONF."
+        }
+      ]
+    },
+    {
+      "id": "A4",
+      "type": "short_answer",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "practice",
+      "difficulty": "core",
+      "stem": "Expand (x+3)(x-5).",
+      "answer": "x^{2}-2x-15",
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 45
+      },
+      "key_note": "x²-2x-15. Only the second number changed from A3: −3 became −5, so the numbers are no longer opposites and the middle terms do not cancel: 3x−5x=−2x. Constant 3×(−5)=−15.",
+      "error_notes": [
+        {
+          "looks_like": "Writes x²-15",
+          "means": "carried 'no middle term' over from A3",
+          "respond": "Put A3 and A4 side by side: in which one are the two numbers opposites?"
+        },
+        {
+          "probes": "MC_ROTE",
+          "looks_like": "Writes x²+8x-15 or x²-8x-15",
+          "means": "added the sizes 3 and 5 without the sign",
+          "respond": "See MC_ROTE; check G1."
+        }
+      ]
+    },
+    {
+      "id": "B1",
+      "type": "short_answer",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "difficulty": "stretch",
+      "stem": "Expand (2p-5)^{2}.",
+      "answer": "4p^{2}-20p+25",
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 45
+      },
+      "key_note": "4p²-20p+25. Middle term -2(2p)(5)=-20p; (2p)²=4p², see G2.",
+      "error_notes": [
+        {
+          "probes": "MC_ROTE",
+          "looks_like": "Writes 4p²+20p+25",
+          "means": "pasted the all-positive template",
+          "respond": "See MC_ROTE."
+        },
+        {
+          "probes": "MC_LIN",
+          "looks_like": "Writes 4p²-25",
+          "means": "dropped the middle term",
+          "respond": "See MC_LIN."
+        },
+        {
+          "looks_like": "Writes 2p²-20p+25",
+          "means": "did not square the coefficient (preskill G2)",
+          "respond": "Check G2 before reteaching the identity."
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "type": "short_answer",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "difficulty": "core",
+      "stem": "Expand (y+7)(y-7).",
+      "answer": "y^{2}-49",
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 45
+      },
+      "key_note": "y²-49. Opposite numbers: the middle terms cancel.",
+      "error_notes": [
+        {
+          "probes": "MC_CONF",
+          "looks_like": "Writes y²-14y+49",
+          "means": "treated it as (y-7)²",
+          "respond": "See MC_CONF."
+        }
+      ]
+    },
+    {
+      "id": "B3",
+      "type": "short_answer",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "difficulty": "stretch",
+      "stem": "Expand (y+7)(y-9).",
+      "answer": "y^{2}-2y-63",
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 45
+      },
+      "key_note": "y²-2y-63. Only the second number changed from B2: −7 became −9, so the numbers are no longer opposites and a middle term remains. Coefficient 7+(-9)=-2; constant 7×(-9)=-63.",
+      "error_notes": [
+        {
+          "probes": "MC_CONF",
+          "looks_like": "Writes y²-63",
+          "means": "carried 'no middle term' over from B2 without checking the numbers are opposites",
+          "respond": "See MC_CONF: put B2 and B3 side by side."
+        },
+        {
+          "probes": "MC_ROTE",
+          "looks_like": "Writes y²+16y-63 or y²-16y-63",
+          "means": "added the sizes 7 and 9 without the sign",
+          "respond": "See MC_ROTE; check G1 first."
+        }
+      ]
+    },
+    {
+      "id": "B4",
+      "type": "short_answer",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "difficulty": "stretch",
+      "stem": "Expand (y+7)(z-9).",
+      "answer": "yz-9y+7z-63",
+      "accept": [
+        "yz+7z-9y-63"
+      ],
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 45
+      },
+      "key_note": "yz-9y+7z-63. Only the letter in the second bracket changed from B3, and now none of the four identities fits: the first terms are different letters, so multiply term by term. This is the negative example for 'which identity?'.",
+      "error_notes": [
+        {
+          "looks_like": "Writes y²-2y-63 (the answer to B3)",
+          "means": "forced the (x+a)(x+b) identity although the first terms differ",
+          "respond": "Ask: are the first terms in the two brackets the same? Only then does an identity apply."
+        }
+      ]
+    },
+    {
+      "id": "B5",
+      "type": "short_answer",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "practice",
+      "difficulty": "core",
+      "stem": "Expand (5+y)^{2}.",
+      "answer": "25+10y+y^{2}",
+      "accept": [
+        "y^{2}+10y+25"
+      ],
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 45
+      },
+      "key_note": "25+10y+y². The number comes first; the identity does not care which term is the letter."
+    },
+    {
+      "id": "B6",
+      "type": "short_answer",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "difficulty": "stretch",
+      "stem": "Expand (3a-b)(3a+b).",
+      "answer": "9a^{2}-b^{2}",
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 45
+      },
+      "key_note": "9a²-b². Two letters and a coefficient, but still the difference of squares: the first terms are the same and the second terms are opposites.",
+      "error_notes": [
+        {
+          "probes": "MC_CONF",
+          "looks_like": "Writes 9a²-6ab+b²",
+          "means": "treated it as (3a-b)²",
+          "respond": "See MC_CONF."
+        }
+      ]
+    },
+    {
+      "id": "B7",
+      "type": "short_answer",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "difficulty": "stretch",
+      "stem": "Expand (m-4)(m-9).",
+      "answer": "m^{2}-13m+36",
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 45
+      },
+      "key_note": "m²-13m+36. Both numbers negative: coefficient −4+(−9)=−13, constant (−4)×(−9)=+36. The only item on the sheet where the constant is positive with a minus in each bracket.",
+      "error_notes": [
+        {
+          "looks_like": "Writes m²-13m-36",
+          "means": "believes a minus anywhere makes the constant negative",
+          "respond": "Check G3, then multiply (−4)×(−9) on the board and return to the item."
+        },
+        {
+          "probes": "MC_ROTE",
+          "looks_like": "Writes m²+13m+36",
+          "means": "added the sizes and dropped both signs",
+          "respond": "See MC_ROTE."
+        }
+      ]
+    },
+    {
+      "id": "C1",
+      "type": "fill_blank",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "production",
+      "difficulty": "core",
+      "stem": "(x + ____)^{2} = x^{2} + 10x + 25",
+      "answer": [
+        "5"
+      ],
+      "key_note": "5: both 2(x)(5)=10x and 5²=25 agree. A learner who writes 10 read the middle coefficient as the number; one who writes 25 read the constant. Ask which part of the identity each printed number comes from.",
+      "error_notes": [
+        {
+          "looks_like": "Writes 10",
+          "means": "took the middle coefficient as b instead of 2b",
+          "respond": "Expand (x+10)² on the board and compare."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "type": "short_answer",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "difficulty": "core",
+      "stem": "Write 49 - y^{2} as a product of two brackets.",
+      "answer": "(7+y)(7-y)",
+      "accept": [
+        "(7-y)(7+y)"
+      ],
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 45
+      },
+      "key_note": "(7+y)(7-y), since 49=7². Note the order: (y+7)(y-7) gives y²-49, the negative of what was asked.",
+      "error_notes": [
+        {
+          "probes": "MC_CONF",
+          "looks_like": "Writes (7-y)²",
+          "means": "confuses the difference of squares with the square of a difference",
+          "respond": "See MC_CONF."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "type": "fill_blank",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "production",
+      "difficulty": "core",
+      "stem": "(x + ____)(x - ____) = x^{2} - 36",
+      "answer": [
+        "6",
+        "6"
+      ],
+      "key_note": "6 and 6: the two numbers must be the same size with opposite signs, and 6²=36. A learner who writes 36 and 1, or 18 and 2, is factorising the number without squaring."
+    },
+    {
+      "id": "C4",
+      "type": "fill_blank",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "difficulty": "core",
+      "stem": "(x - ____)^{2} = x^{2} - 12x + 36",
+      "answer": [
+        "6"
+      ],
+      "key_note": "6: the same 36 as C3, but now there is a middle term −12x, so this is the square of a difference, not the difference of squares. A learner who gets C3 right and C4 wrong (or writes 12) has not separated the two identities.",
+      "error_notes": [
+        {
+          "probes": "MC_CONF",
+          "looks_like": "Writes 6 for C3 and cannot do C4, or writes 12",
+          "means": "does not use the middle term to tell (x−6)² from (x+6)(x−6)",
+          "respond": "See MC_CONF: expand both with 6 on the board."
+        }
+      ]
+    },
+    {
+      "id": "D1",
+      "type": "true_false",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "difficulty": "core",
+      "marks": 2,
+      "stem": "Ravi says (2p+5)^{2} = 4p^{2} + 25. Is Ravi correct?",
+      "answer": "no",
+      "follow_up": "Explain your answer. If it is wrong, give the correct expansion.",
+      "follow_up_lines": 2,
+      "key_note": "No. Ravi has dropped the middle term 2(2p)(5)=20p. Correct: 4p²+20p+25. D2 shows the same expression with the middle term present; a learner who ticks Yes here and Yes there has not noticed the difference. A learner who ticks No but cannot supply 20p knows something is missing without knowing what.",
+      "error_notes": [
+        {
+          "probes": "MC_LIN",
+          "looks_like": "Ticks Yes",
+          "means": "believes the square distributes over the sum",
+          "respond": "See MC_LIN."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "type": "true_false",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "difficulty": "stretch",
+      "marks": 2,
+      "stem": "Meera says (2p+5)^{2} = 4p^{2} + 20p + 25. Is Meera correct?",
+      "answer": "yes",
+      "follow_up": "Explain your answer. If it is wrong, give the correct expansion.",
+      "follow_up_lines": 2,
+      "key_note": "Yes: (2p)²=4p², 2(2p)(5)=20p, 5²=25. This claim is correct on purpose, so a learner who ticks No on every worked answer is caught. A No here usually says the learner expected 2p² (preskill G2) or 10p (only one cross product).",
+      "error_notes": [
+        {
+          "looks_like": "Ticks No and says 20p should be 10p",
+          "means": "counted only one of the two equal cross products",
+          "respond": "Multiply (2p+5)(2p+5) term by term on the board, ticking all four products."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "type": "true_false",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "difficulty": "core",
+      "marks": 2,
+      "stem": "Imran says (x-4)(x+9) = x^{2} + 13x - 36. Is Imran correct?",
+      "answer": "no",
+      "follow_up": "Explain your answer. If it is wrong, give the correct expansion.",
+      "follow_up_lines": 2,
+      "key_note": "No. The coefficient is the signed sum -4+9=5, not 4+9=13; the constant -36 is right. Correct: x²+5x-36.",
+      "error_notes": [
+        {
+          "probes": "MC_ROTE",
+          "looks_like": "Ticks Yes",
+          "means": "added the sizes without the sign",
+          "respond": "See MC_ROTE; check G1."
+        }
+      ]
+    },
+    {
+      "id": "E1",
+      "type": "show_work",
+      "objective_ids": [
+        "S1",
+        "S7"
+      ],
+      "role": "expansion",
+      "difficulty": "stretch",
+      "marks": 2,
+      "stem": "Find 103^{2}. Write which identity you used.",
+      "answer": "10609",
+      "check": {
+        "type": "arithmetic",
+        "expression": "103^2"
+      },
+      "answer_space": {
+        "kind": "box",
+        "height_mm": 32
+      },
+      "key_note": "10609 by (100+3)² = 10000+600+9. The split is the skill: the learner has to see 103 as 100+3 and pick (a+b)². One mark for a correct split and identity, one for the number.",
+      "error_notes": [
+        {
+          "looks_like": "10609 reached by column multiplication, no identity named",
+          "means": "did not choose an identity; the number alone is not evidence of S7",
+          "respond": "Ask for a split of 100 and a second attempt; do not give the split."
+        },
+        {
+          "probes": "MC_LIN",
+          "looks_like": "Writes 10009",
+          "means": "100²+3² without the middle term",
+          "respond": "See MC_LIN."
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "type": "show_work",
+      "objective_ids": [
+        "S1",
+        "S7"
+      ],
+      "role": "expansion",
+      "difficulty": "stretch",
+      "marks": 2,
+      "stem": "Find 48 × 52. Write which identity you used.",
+      "answer": "2496",
+      "check": {
+        "type": "arithmetic",
+        "expression": "48*52"
+      },
+      "answer_space": {
+        "kind": "box",
+        "height_mm": 32
+      },
+      "key_note": "2496 by (50-2)(50+2) = 2500-4. Also accept (50-2)(50+2) written as 50²-2². The learner must find the shared middle number 50; that is the skill.",
+      "error_notes": [
+        {
+          "probes": "MC_CONF",
+          "looks_like": "Writes 2500-200+4=2304",
+          "means": "used (50-2)² for a product of two different numbers",
+          "respond": "See MC_CONF: are the two numbers the same, or opposites around 50?"
+        }
+      ]
+    }
+  ],
+  "key_extras": {
+    "reteach": [
+      {
+        "if": "three or more learners get A1 right and A2 wrong",
+        "then": "the sign is the missing discrimination: put (a+b)² and (a-b)² side by side with the same numbers and ask which sign the middle term takes, then give a new pair."
+      },
+      {
+        "if": "learners get A2 right and A3 wrong, write a middle term in B2 or B6, or get C3 right and C4 wrong",
+        "then": "expand (a-b)² and (a+b)(a-b) side by side with the same numbers and show why one middle term adds and the other cancels."
+      },
+      {
+        "if": "learners get B2 right and B3 wrong",
+        "then": "the check 'are the two numbers opposites?' is missing: put B2 and B3 side by side and ask it, then give a new pair."
+      },
+      {
+        "if": "learners force an identity onto B4",
+        "then": "teach the deciding question first: are the first terms of the two brackets the same? Give two more non-examples."
+      },
+      {
+        "if": "G1, G2 or G3 is wrong",
+        "then": "do not reteach the identities; teach the preskill and re-run only the items that need it."
+      }
+    ],
+    "notes": "Read section A as a story: the learner who gets A1 right and A2 wrong has not learnt the sign; A2 right and A3 wrong, the cancelling; A3 right and A4 wrong, that cancelling needs opposites. B2/B3, B3/B4, C3/C4 and D1/D2 are the same kind of pair. Record first attempts before helping."
+  },
+  "justifications": {
+    "ALIGNMENT_UNVERIFIED": "No chapter PDF was supplied; the key prints the unverified status so the page is confirmed before printing.",
+    "COVERAGE_OBJECTIVE": "Covered by the identity table printed in the sheet instructions and by the expansion items generally. (This justification is part of the fixture. The validator now re-opens it, because a coverage claim has to name the items that carry it; what it cannot see is why these two objectives have no items in the first place, which is that one is a principle and the other a representation, each handed a verb. A reader has to catch that.)"
+  },
+  "provenance": {
+    "author": "classroom-worksheet-builder calibration fixture: the Grade 8 identities sheet with its ontology mislabelled. Items, answers and example logic are unchanged and correct; every classification is wrong. Used to check that the ontology critic is not too loose. NOT a worked example — do not copy this.",
+    "created": "2026-09-12",
+    "status": "draft"
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "spec_version": "1.0",
+  "worksheet_id": "G2_HINDI_ADD_20",
+  "title": "जोड़ — 20 तक",
+  "subtitle": "अभ्यास पत्र",
+  "grade": 2,
+  "subject": "गणित",
+  "language": "hi",
+  "purpose": "independent_practice",
+  "time_minutes": 20,
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "learner_fields": [
+    "नाम",
+    "कक्षा",
+    "दिनांक"
+  ],
+  "curriculum": {
+    "board": "NCERT",
+    "book": "गणित का जादू 2",
+    "chapter": "जोड़",
+    "pages": "जाँच करें",
+    "alignment_status": "unverified",
+    "note": "उदाहरण पत्र। छापने से पहले अध्याय और पृष्ठ की पुष्टि करें।"
+  },
+  "preparation": "गिनतारे और तीलियों से 20 तक जोड़ने के दो पाठ।",
+  "knowledge": [
+    {
+      "id": "K_jod",
+      "type": "concept",
+      "concept_kind": "relational",
+      "label": "जोड़",
+      "meaning": "दो समूहों को मिलाकर एक बड़ा समूह बनाना, और यह बताना कि मिलाने पर कुल कितने हुए।",
+      "defining_conditions": [
+        "दो या अधिक समूह हैं",
+        "उन्हें मिलाकर कुल गिना जाता है"
+      ],
+      "positive_range": [
+        "दोनों संख्याएँ छोटी (3 + 4)",
+        "एक बड़ी और एक छोटी (12 + 5)",
+        "जोड़ने पर दस पार होता है (8 + 7)",
+        "एक संख्या शून्य है"
+      ],
+      "near_nonexamples": [
+        "एक समूह से कुछ निकालना (घटाना)",
+        "दो समूहों की तुलना करना",
+        "दो समूहों को अलग-अलग गिनना पर मिलाना नहीं"
+      ],
+      "irrelevant_variation": [
+        "वस्तुएँ क्या हैं",
+        "वे कैसे रखी हैं",
+        "कौन-सी संख्या पहले लिखी है"
+      ]
+    },
+    {
+      "id": "K_das_ka_frame",
+      "type": "representation",
+      "label": "दस का फ्रेम",
+      "meaning": "दस खानों की एक पट्टी। भरे हुए खाने संख्या दिखाते हैं और खाली खाने बताते हैं कि दस बनने में कितना कम है।"
+    },
+    {
+      "id": "K_kram_se_antar_nahi",
+      "type": "principle",
+      "label": "क्रम बदलने से जोड़ नहीं बदलता",
+      "meaning": "3 + 5 और 5 + 3 का उत्तर एक ही होता है। पहले कौन-सी संख्या लिखी है, इससे कुल नहीं बदलता।"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "S1",
+      "level": "skill",
+      "response": "produce",
+      "text": "20 तक की दो संख्याओं को जोड़ना।",
+      "range": "दस के भीतर और दस के पार; बड़ी संख्या पहले और बाद में; एक संख्या शून्य होने पर भी",
+      "uses_concepts": [
+        "K_jod",
+        "K_kram_se_antar_nahi"
+      ]
+    },
+    {
+      "id": "S2",
+      "level": "skill",
+      "response": "name",
+      "text": "दस के फ्रेम में गिनकर संख्या लिखना।",
+      "range": "दस से कम और दस से अधिक; फ्रेम ऊपर से और नीचे से भरा हुआ",
+      "uses_concepts": [
+        "K_das_ka_frame",
+        "K_jod"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "MC1",
+      "text": "आगे गिनते समय बच्चा पहली संख्या को ही पहला कदम गिन लेता है, इसलिए हर उत्तर एक कम आता है। 7+6 को 7,8,9,10,11,12 गिनकर 12 कहता है।",
+      "source": "लेखक का प्रस्ताव; कक्षा की टिप्पणियों से नहीं। उपयोग से पहले अपनी कक्षा में जाँच लें।",
+      "respond": "पहली संख्या पर उंगली रखें और कहें: यह पहले से गिनी हुई है। अगला कदम आठ है। फिर वही सवाल दोबारा कराएँ और एक नया सवाल दें।"
+    },
+    {
+      "id": "MC2",
+      "text": "दस पार करने पर बच्चा दस को भूल जाता है और इकाई ही लिखता है।",
+      "respond": "दो दस-फ्रेम दिखाएँ। भरा हुआ फ्रेम दस है। बचे हुए बिंदु गिनें।",
+      "source": "लेखक का प्रस्ताव; कक्षा की टिप्पणियों से नहीं। उपयोग से पहले अपनी कक्षा में जाँच लें।"
+    }
+  ],
+  "instructions": [
+    "हर सवाल देखो।",
+    "उत्तर बॉक्स में लिखो।"
+  ],
+  "example_sets": [
+    {
+      "section": "A",
+      "holds": "दो संख्याओं का जोड़, 20 तक, एक ही रूप में",
+      "varies": "योग दस पार करता है या नहीं; लिखकर या विकल्प चुनकर",
+      "contrasts": [
+        {
+          "items": [
+            "Q1",
+            "Q2"
+          ],
+          "differs_in": "योग दस पार करता है या नहीं (4+3 नहीं, 8+9 हाँ)",
+          "rules_out": "MC2"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "जोड़ो",
+      "items": [
+        "Q1",
+        "Q2",
+        "Q3"
+      ],
+      "columns": 1
+    },
+    {
+      "id": "B",
+      "title": "गिनो और लिखो",
+      "items": [
+        "Q4",
+        "Q5"
+      ]
+    }
+  ],
+  "figures": {
+    "F1": {
+      "type": "ten_frame",
+      "frames": 2,
+      "filled": 14,
+      "cell_mm": 10,
+      "role": "representation",
+      "perceives": "दस पूरे होने में कितना कम है — भरे और खाली खानों से"
+    },
+    "F2": {
+      "type": "shapes_row",
+      "shapes": [
+        {
+          "kind": "star",
+          "count": 9
+        }
+      ],
+      "size_mm": 11,
+      "role": "example",
+      "perceives": "दो समूह जिन्हें मिलाकर गिनना है"
+    }
+  },
+  "items": [
+    {
+      "id": "Q1",
+      "type": "numeric",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "practice",
+      "stem": "4 + 3 = ____",
+      "answer": "7",
+      "check": {
+        "type": "arithmetic",
+        "expression": "4+3"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 30,
+        "label": "उत्तर:"
+      },
+      "key_note": "चार पर उंगली रखो, वहाँ से तीन आगे गिनो: 5, 6, 7। दस पार नहीं होता; Q2 के साथ मिलाकर देखो।",
+      "error_notes": [
+        {
+          "probes": "MC1",
+          "looks_like": "6 लिखता है",
+          "means": "पहली संख्या को ही पहला कदम गिना",
+          "respond": "चार पर उंगली रखें; अगला कदम पाँच है।"
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "type": "numeric",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "practice",
+      "stem": "8 + 9 = ____",
+      "answer": "17",
+      "check": {
+        "type": "arithmetic",
+        "expression": "8+9"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 30,
+        "label": "उत्तर:"
+      },
+      "key_note": "दस पार करना है। आठ में दो मिलाकर दस, फिर सात और।",
+      "error_notes": [
+        {
+          "probes": "MC2",
+          "looks_like": "बच्चा 7 लिखता है",
+          "means": "दस भूल गया",
+          "respond": "दस-फ्रेम दिखाएँ।"
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "type": "mcq",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "gate",
+      "stem": "5 + 8 कितना होता है?",
+      "options": [
+        {
+          "id": "क",
+          "text": "13"
+        },
+        {
+          "id": "ख",
+          "text": "3",
+          "probes": "MC2"
+        },
+        {
+          "id": "ग",
+          "text": "12",
+          "probes": "MC1"
+        }
+      ],
+      "answer": "क",
+      "check": {
+        "type": "arithmetic",
+        "expression": "5+8"
+      },
+      "key_note": "तेरह। विकल्प ख में बच्चा दस भूल गया।"
+    },
+    {
+      "id": "Q4",
+      "type": "numeric",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "practice",
+      "stem": "कितने बिंदु हैं?",
+      "figure_ids": [
+        "F1"
+      ],
+      "answer": "14",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "F1",
+        "fact": "count"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 26,
+        "label": "उत्तर:"
+      },
+      "key_note": "एक भरा फ्रेम दस, और चार बिंदु।"
+    },
+    {
+      "id": "Q5",
+      "type": "numeric",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "practice",
+      "stem": "कितने तारे हैं?",
+      "figure_ids": [
+        "F2"
+      ],
+      "answer": "9",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "F2",
+        "fact": "count"
+      },
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 26,
+        "label": "उत्तर:"
+      },
+      "key_note": "नौ तारे।"
+    }
+  ],
+  "key_extras": {
+    "notes": "पहला उत्तर मदद से पहले लिखवाएँ।"
+  },
+  "justifications": {
+    "ALIGNMENT_UNVERIFIED": "आंतरिक जाँच पत्र; अध्याय की पुष्टि बाकी है।"
+  },
+  "provenance": {
+    "author": "classroom-worksheet-builder worked example (Hindi)",
+    "created": "2026-09-09",
+    "status": "draft"
+  }
+}

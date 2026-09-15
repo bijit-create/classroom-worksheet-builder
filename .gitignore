@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+trial-demo/
+worksheets/
+.in_use/
+.orphaned_at
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example

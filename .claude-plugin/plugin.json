@@ -1,0 +1,19 @@
+{
+  "name": "classroom-worksheet-builder",
+  "version": "1.8.0-beta.1",
+  "description": "Create printable school worksheets, check existing questions, and make different versions. Includes a separate teacher answer key with explanations and next steps.",
+  "author": {
+    "name": "ConveGenius"
+  },
+  "homepage": "https://github.com/bijit-create/classroom-worksheet-builder",
+  "repository": "https://github.com/bijit-create/classroom-worksheet-builder",
+  "keywords": [
+    "worksheets",
+    "teachers",
+    "classroom",
+    "education",
+    "answer-keys",
+    "practice",
+    "assessment"
+  ]
+}

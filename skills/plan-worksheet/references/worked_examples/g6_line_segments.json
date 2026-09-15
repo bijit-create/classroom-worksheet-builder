@@ -1,0 +1,906 @@
+{
+  "spec_version": "1.0",
+  "worksheet_id": "G6_LINE_SEGMENT_CHECK_A",
+  "title": "Is it one line segment?",
+  "subtitle": "Independent check after the line-segment lesson",
+  "grade": 6,
+  "subject": "Mathematics",
+  "language": "en",
+  "purpose": "assessment",
+  "time_minutes": 20,
+  "show_marks": false,
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "curriculum": {
+    "board": "NCERT",
+    "book": "Ganita Prakash, Grade 6, Reprint 2026-27",
+    "chapter": "2 Lines and Angles",
+    "section": "2.2 Line Segment",
+    "pages": "printed p.14 (chapter PDF p.2); supporting conventions 2.1-2.4, pp.13-15",
+    "alignment_status": "verified_by_user",
+    "note": "Section inspected for the DI LLM Production Kit reference lesson (9 September 2026). Learner wording 'straight and has two endpoints' is an operational paraphrase for this drawing family, not an NCERT quotation."
+  },
+  "sources": [
+    {
+      "id": "NCERT6",
+      "title": "Ganita Prakash, Grade 6, chapter 2 Lines and Angles, section 2.2",
+      "locator": "https://ncert.nic.in/textbook/pdf/fegp102.pdf, printed p.14"
+    },
+    {
+      "id": "TOI",
+      "title": "Engelmann & Carnine, Theory of Instruction: worksheet and workcheck (ch.16), corrections (ch.27)",
+      "locator": "PDF pp.324-327; pp.588-593 of the user-supplied edition"
+    },
+    {
+      "id": "KIT",
+      "title": "DI LLM Production Kit reference lesson G6_LINE_SEGMENT_SIMPLE_V1 (exit check A1-A8)",
+      "locator": "examples/line_segment/lesson.json"
+    }
+  ],
+  "preparation": "The full line-segment lesson: private entry check; positive models and controlled contrasts (straight versus bent with the same endpoints; ends versus arrow); guided practice G1-G6 with first responses recorded; the four-item readiness gate. Use this sheet only after the gate, before any reteaching.",
+  "knowledge": [
+    {
+      "id": "K_line_segment",
+      "type": "concept",
+      "concept_kind": "class",
+      "label": "line segment",
+      "meaning": "A straight path with two endpoints. Both conditions must hold together: straight, and stopping at each end.",
+      "defining_conditions": [
+        "the path is straight all the way",
+        "it has exactly two endpoints, so it stops at both ends"
+      ],
+      "positive_range": [
+        "horizontal, vertical and slanted",
+        "long and short",
+        "drawn thick and thin",
+        "one of the two sides of a longer figure"
+      ],
+      "near_nonexamples": [
+        "a curve with two endpoints (has the endpoints, is not straight)",
+        "a ray (is straight, goes on at one end)",
+        "a line (is straight, goes on at both ends)",
+        "two straight pieces meeting at a corner (straight in parts, not one straight path)"
+      ],
+      "irrelevant_variation": [
+        "how it is turned",
+        "its length",
+        "its thickness",
+        "where on the page it sits"
+      ]
+    },
+    {
+      "id": "K_endpoint",
+      "type": "concept",
+      "concept_kind": "structural",
+      "label": "endpoint",
+      "meaning": "A point where the path stops. It is what tells a segment from a ray or a line, and it is what a segment is named by.",
+      "defining_conditions": [
+        "the path ends there",
+        "it is marked as a point"
+      ],
+      "positive_range": [
+        "a dot at each end of a drawn segment",
+        "the corner of a table edge",
+        "a labelled point A or B"
+      ],
+      "near_nonexamples": [
+        "an arrow head, which says the path goes on",
+        "a point in the middle of a segment"
+      ],
+      "irrelevant_variation": [
+        "the letter used",
+        "whether the dot is drawn large or small"
+      ]
+    },
+    {
+      "id": "K_segment_naming",
+      "type": "fact",
+      "label": "a segment is named by its two endpoints",
+      "meaning": "A segment with endpoints A and B is written AB or BA. The order of the two letters does not change which segment it is."
+    }
+  ],
+  "objectives": [
+    {
+      "id": "S1",
+      "level": "skill",
+      "response": "choice",
+      "text": "Decide whether a whole drawing is one line segment: it is straight and has two endpoints.",
+      "range": "straight and curved; stopping and going on; horizontal, vertical and slanted; one piece and two pieces meeting at a corner",
+      "uses_concepts": [
+        "K_line_segment",
+        "K_endpoint"
+      ]
+    },
+    {
+      "id": "S2",
+      "level": "skill",
+      "response": "explain",
+      "text": "Give the deciding feature: 'straight and two endpoints' for yes; 'not straight' or 'it goes on' for no.",
+      "range": "a yes case and a no case; both reasons for saying no",
+      "uses_concepts": [
+        "K_line_segment",
+        "K_endpoint"
+      ]
+    },
+    {
+      "id": "S3",
+      "level": "skill",
+      "response": "name",
+      "text": "Name a line segment by its endpoints.",
+      "range": "endpoints labelled in either order; segments turned different ways",
+      "uses_concepts": [
+        "K_segment_naming",
+        "K_endpoint"
+      ]
+    },
+    {
+      "id": "S4",
+      "level": "skill",
+      "response": "construct",
+      "text": "Draw a labelled line segment with a ruler.",
+      "range": "different lengths and different directions, not only horizontal; endpoints labelled with letters of your own choosing",
+      "uses_concepts": [
+        "K_line_segment",
+        "K_endpoint",
+        "K_segment_naming"
+      ]
+    },
+    {
+      "id": "S5",
+      "level": "skill",
+      "response": "name",
+      "text": "Find a straight-edge model of a line segment in the surroundings.",
+      "range": "edges of objects in the room; things that are straight and stop, not things that are merely long",
+      "uses_concepts": [
+        "K_line_segment",
+        "K_endpoint"
+      ]
+    }
+  ],
+  "instructional_units": [
+    {
+      "id": "U_segment",
+      "target": "Determine whether a path is a line segment from the joint conditions straight and two endpoints.",
+      "target_kind": "discrimination",
+      "new_relation": "both conditions must hold together: straight alone admits a ray, two endpoints alone admits a curve",
+      "establishes": [
+        "S1",
+        "S2"
+      ],
+      "uses_concepts": [
+        "K_line_segment",
+        "K_endpoint"
+      ],
+      "preskills": [
+        "P3",
+        "P1",
+        "P2"
+      ],
+      "phases": [
+        "expand",
+        "integrate"
+      ],
+      "sections": [
+        "A",
+        "B"
+      ],
+      "test_items": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8"
+      ],
+      "note": "Established in the lesson, not here: this sheet is an assessment, so it carries the generalisation test and nothing else. Section A varies orientation and length while holding the two conditions; B asks which condition decided it."
+    },
+    {
+      "id": "U_naming",
+      "target": "Name a line segment by its two endpoints.",
+      "target_kind": "label",
+      "new_relation": "a name for a thing the learner already recognises, and the order of the two letters does not change the segment",
+      "establishes": [
+        "S3",
+        "S4"
+      ],
+      "uses_concepts": [
+        "K_segment_naming",
+        "K_endpoint"
+      ],
+      "preskills": [
+        "S1",
+        "P2"
+      ],
+      "phases": [
+        "expand"
+      ],
+      "sections": [
+        "C"
+      ],
+      "test_items": [
+        "C1",
+        "C2"
+      ],
+      "note": "A new label over an established discrimination, which is why it needs far less than U_segment: the learner is not learning what a segment is here, only what to call it."
+    },
+    {
+      "id": "U_model",
+      "target": "Find a straight-edge model of a line segment in the surroundings.",
+      "target_kind": "discrimination",
+      "new_relation": "the two conditions apply to real edges, not only to drawn lines",
+      "establishes": [
+        "S5"
+      ],
+      "uses_concepts": [
+        "K_line_segment",
+        "K_endpoint"
+      ],
+      "preskills": [
+        "S1"
+      ],
+      "phases": [
+        "integrate"
+      ],
+      "sections": [
+        "C"
+      ],
+      "test_items": [
+        "C3"
+      ],
+      "note": "Transfer out of the page. One item is enough to show it and not enough to establish it; if C3 fails, the discrimination is not what to reteach."
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "MC1",
+      "text": "Accepts a bent or curved path as a line segment because it has two endpoints.",
+      "source": "kit misrule list",
+      "respond": "Show the contrast pair with the same endpoints, labels and ink: one straight, one bent. 'Both have two endpoints. This one is not straight. It is not one line segment.' Test the missed item, then a new pair."
+    },
+    {
+      "id": "MC2",
+      "text": "Reads the arrowhead as an endpoint, so a ray or a line is counted as a segment.",
+      "source": "kit misrule list",
+      "respond": "Return to the arrow convention: 'The arrow means the path goes on without an end. It does not end at B.' Do not fade the arrow; it is notation, not a prompt. Retest with a ray whose arrow points the other way."
+    },
+    {
+      "id": "MC3",
+      "text": "Treats a labelled point inside the segment as an endpoint, or says the whole drawing is 'two segments' when asked about the whole.",
+      "source": "kit item A4",
+      "respond": "Trace the whole path with a finger from end to end: 'Where does it end? Here and here. M is a point on the segment, not where it ends.' Then ask the whole-drawing question again."
+    }
+  ],
+  "instructions": [
+    "Look at the whole drawing before you answer.",
+    "Tick Yes or No.",
+    "Work on your own."
+  ],
+  "preskills": [
+    {
+      "id": "P1",
+      "text": "Read an arrowhead on a drawing as 'the path goes on without an end'.",
+      "taught": "the arrow-convention slides in the line-segment lesson"
+    },
+    {
+      "id": "P2",
+      "text": "Read a dot on a drawing as a marked point, whether or not it is lettered.",
+      "taught": "section 2.1 conventions"
+    },
+    {
+      "id": "P3",
+      "text": "Tell a straight path from a curved one.",
+      "taught": "earlier in the same lesson"
+    }
+  ],
+  "example_sets": [
+    {
+      "section": "A",
+      "holds": "the question, the ink, the figure width, the whole drawing as the referent; and within each contrast pair, the placement of the path — the negative is the positive with one condition changed",
+      "varies": "across the positives: slant, length, position, letters or none, an extra marked point inside",
+      "contrasts": [
+        {
+          "items": [
+            "A1",
+            "A2"
+          ],
+          "differs_in": "straight against curved; both have two endpoints",
+          "rules_out": "MC1"
+        },
+        {
+          "items": [
+            "A4",
+            "A5"
+          ],
+          "differs_in": "two endpoints against two arrowheads; both straight, both carry the point M",
+          "rules_out": "MC2"
+        },
+        {
+          "items": [
+            "A7",
+            "A8"
+          ],
+          "differs_in": "bent against straight; both have two endpoints",
+          "rules_out": "MC1"
+        }
+      ],
+      "new_instances": "None of the eight drawings is a lesson slide re-lettered: A4 adds an internal point (MC3), A6 is vertical, A6 and A8 carry no letters.",
+      "target": "U_segment",
+      "intended_generalisation": "a path is one line segment when it is straight and stops at both ends; either condition on its own is not enough",
+      "wording": "Is it one line segment?",
+      "rules_out": [
+        "MC1",
+        "MC2",
+        "MC3",
+        "line segments are horizontal",
+        "line segments carry lettered endpoints",
+        "the longer straight thing is the segment"
+      ]
+    },
+    {
+      "section": "C",
+      "holds": "a segment is named or found by its two endpoints",
+      "varies": "a printed segment to name, one the learner draws, one found on a real object",
+      "contrasts": [],
+      "new_instances": "C3 leaves the page: the learner must pick out one straight edge of an object, not the object.",
+      "target": "U_naming",
+      "intended_generalisation": "a segment is named by its two endpoints, in either order, and by nothing else on the drawing",
+      "rules_out": [
+        "MC3",
+        "a segment is named by any two marked points on it"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "A",
+      "title": "Check on your own",
+      "instructions": "Is the whole drawing one line segment?",
+      "items": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8"
+      ],
+      "columns": 2
+    },
+    {
+      "id": "B",
+      "title": "Show why",
+      "items": [
+        "B1",
+        "B2"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Name and find",
+      "items": [
+        "C1",
+        "C2",
+        "C3"
+      ]
+    }
+  ],
+  "figures": {
+    "FA1": {
+      "type": "path",
+      "kind": "segment",
+      "a": [
+        0.2,
+        0.35
+      ],
+      "b": [
+        0.8,
+        0.6
+      ],
+      "labels": [
+        "R",
+        "S"
+      ],
+      "width_mm": 55,
+      "role": "example",
+      "perceives": "a path that is straight and stops at both ends, drawn on a slant so 'segment' does not mean 'horizontal'"
+    },
+    "FA2": {
+      "type": "path",
+      "kind": "curve",
+      "a": [
+        0.2,
+        0.35
+      ],
+      "b": [
+        0.8,
+        0.6
+      ],
+      "labels": [
+        "C",
+        "D"
+      ],
+      "width_mm": 55,
+      "role": "minimum_difference",
+      "perceives": "the same two endpoints with the straightness taken away; only the bend has changed"
+    },
+    "FA3": {
+      "type": "path",
+      "kind": "ray",
+      "a": [
+        0.25,
+        0.3
+      ],
+      "b": [
+        0.7,
+        0.7
+      ],
+      "labels": [
+        "E",
+        "F"
+      ],
+      "width_mm": 55,
+      "role": "example",
+      "perceives": "a straight path that goes on at one end: the arrowhead is the only thing that says so"
+    },
+    "FA4": {
+      "type": "path",
+      "kind": "segment",
+      "a": [
+        0.15,
+        0.5
+      ],
+      "b": [
+        0.85,
+        0.5
+      ],
+      "labels": [
+        "G",
+        "H"
+      ],
+      "internal": {
+        "t": 0.55,
+        "label": "M"
+      },
+      "width_mm": 55,
+      "role": "sameness_variation",
+      "perceives": "a segment lying flat with a marked point M on it, so an extra dot inside is shown not to make two segments"
+    },
+    "FA5": {
+      "type": "path",
+      "kind": "line",
+      "a": [
+        0.15,
+        0.5
+      ],
+      "b": [
+        0.85,
+        0.5
+      ],
+      "labels": [
+        "J",
+        "K"
+      ],
+      "width_mm": 55,
+      "internal": {
+        "t": 0.55,
+        "label": "M"
+      },
+      "role": "minimum_difference",
+      "perceives": "FA4 with both ends replaced by arrowheads and nothing else changed, including M"
+    },
+    "FA6": {
+      "type": "path",
+      "kind": "segment",
+      "a": [
+        0.5,
+        0.15
+      ],
+      "b": [
+        0.5,
+        0.85
+      ],
+      "labels": [],
+      "width_mm": 55,
+      "role": "sameness_variation",
+      "perceives": "a segment standing upright with no letters, so neither slant nor lettering is part of being a segment"
+    },
+    "FA7": {
+      "type": "path",
+      "kind": "bent",
+      "a": [
+        0.2,
+        0.4
+      ],
+      "b": [
+        0.8,
+        0.4
+      ],
+      "labels": [],
+      "width_mm": 55,
+      "role": "example",
+      "perceives": "a path with two endpoints that is not straight, with no letters, so 'unlettered' is not a mark of a segment either"
+    },
+    "FA8": {
+      "type": "path",
+      "kind": "segment",
+      "a": [
+        0.2,
+        0.4
+      ],
+      "b": [
+        0.8,
+        0.4
+      ],
+      "labels": [],
+      "width_mm": 55,
+      "role": "minimum_difference",
+      "perceives": "FA7 straightened and nothing else changed"
+    },
+    "FC1": {
+      "type": "path",
+      "kind": "segment",
+      "a": [
+        0.2,
+        0.6
+      ],
+      "b": [
+        0.75,
+        0.3
+      ],
+      "labels": [
+        "P",
+        "Q"
+      ],
+      "width_mm": 55,
+      "internal": {
+        "t": 0.55,
+        "label": "M"
+      },
+      "role": "example",
+      "perceives": "a segment whose two endpoints P and Q are lettered, with a lettered point M inside it that is not an end"
+    }
+  },
+  "items": [
+    {
+      "id": "A1",
+      "type": "true_false",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "gate",
+      "stem": "Is it one line segment?",
+      "figure_ids": [
+        "FA1"
+      ],
+      "answer": "yes",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "FA1",
+        "fact": "is_segment"
+      },
+      "key_note": "Yes. It is straight and has two endpoints (R and S). Slant does not matter.",
+      "source_ids": [
+        "KIT"
+      ]
+    },
+    {
+      "id": "A2",
+      "type": "true_false",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "stem": "Is it one line segment?",
+      "figure_ids": [
+        "FA2"
+      ],
+      "answer": "no",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "FA2",
+        "fact": "is_segment"
+      },
+      "key_note": "No. It has two endpoints but it is not straight.",
+      "error_notes": [
+        {
+          "probes": "MC1",
+          "looks_like": "Ticks Yes",
+          "means": "endpoints counted, straightness not checked",
+          "respond": "Same-endpoint straight/bent contrast."
+        }
+      ],
+      "source_ids": [
+        "KIT"
+      ]
+    },
+    {
+      "id": "A3",
+      "type": "true_false",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "stem": "Is it one line segment?",
+      "figure_ids": [
+        "FA3"
+      ],
+      "answer": "no",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "FA3",
+        "fact": "is_segment"
+      },
+      "key_note": "No. The arrow means the path goes on past F without an end. Only E is an endpoint.",
+      "error_notes": [
+        {
+          "probes": "MC2",
+          "looks_like": "Ticks Yes",
+          "means": "arrowhead read as an endpoint",
+          "respond": "Arrow convention slide; retest with a ray pointing the other way."
+        }
+      ],
+      "source_ids": [
+        "KIT"
+      ]
+    },
+    {
+      "id": "A4",
+      "type": "true_false",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "stem": "Is it one line segment?",
+      "figure_ids": [
+        "FA4"
+      ],
+      "answer": "yes",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "FA4",
+        "fact": "is_segment"
+      },
+      "key_note": "Yes. The whole drawing is straight and ends at G and H. M is a point on the segment, not an endpoint.",
+      "error_notes": [
+        {
+          "probes": "MC3",
+          "looks_like": "Ticks No, or says 'it is two segments'",
+          "means": "internal point treated as an endpoint",
+          "respond": "Trace the whole path end to end."
+        }
+      ],
+      "source_ids": [
+        "KIT"
+      ]
+    },
+    {
+      "id": "A5",
+      "type": "true_false",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "stem": "Is it one line segment?",
+      "figure_ids": [
+        "FA5"
+      ],
+      "answer": "no",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "FA5",
+        "fact": "is_segment"
+      },
+      "key_note": "No. Arrows at both ends: the path goes on in both directions. It has no endpoints. M is on this one too, so a learner who says No here and No on A4 is not reacting to M; one who says Yes here has read the arrowheads as ends.",
+      "error_notes": [
+        {
+          "probes": "MC2",
+          "looks_like": "Ticks Yes",
+          "means": "arrowheads read as endpoints",
+          "respond": "Arrow convention."
+        }
+      ],
+      "source_ids": [
+        "KIT"
+      ]
+    },
+    {
+      "id": "A6",
+      "type": "true_false",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "gate",
+      "stem": "Is it one line segment?",
+      "figure_ids": [
+        "FA6"
+      ],
+      "answer": "yes",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "FA6",
+        "fact": "is_segment"
+      },
+      "key_note": "Yes. Straight, two endpoints. No letters are needed for the decision; a vertical segment is still a segment.",
+      "source_ids": [
+        "KIT"
+      ]
+    },
+    {
+      "id": "A7",
+      "type": "true_false",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "probe",
+      "stem": "Is it one line segment?",
+      "figure_ids": [
+        "FA7"
+      ],
+      "answer": "no",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "FA7",
+        "fact": "is_segment"
+      },
+      "key_note": "No. It is not straight. It is bent at one point. (A bent path contains straight parts, but the whole drawing is not one line segment.)",
+      "error_notes": [
+        {
+          "probes": "MC1",
+          "looks_like": "Ticks Yes",
+          "means": "two endpoints counted as enough",
+          "respond": "Straight/bent contrast with the same endpoints."
+        }
+      ],
+      "source_ids": [
+        "KIT"
+      ]
+    },
+    {
+      "id": "A8",
+      "type": "true_false",
+      "objective_ids": [
+        "S1"
+      ],
+      "role": "gate",
+      "stem": "Is it one line segment?",
+      "figure_ids": [
+        "FA8"
+      ],
+      "answer": "yes",
+      "check": {
+        "type": "figure_fact",
+        "figure_id": "FA8",
+        "fact": "is_segment"
+      },
+      "key_note": "Yes. Straight with two endpoints; no dots or letters needed.",
+      "source_ids": [
+        "KIT"
+      ]
+    },
+    {
+      "id": "B1",
+      "type": "long_answer",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "production",
+      "stem": "Choose one drawing where you ticked Yes. Write its number. Show why it is one line segment.",
+      "answer_space": {
+        "kind": "lines",
+        "lines": 3
+      },
+      "rubric": "Any Yes item (1, 4, 6 or 8). For yes, both features are needed: it is straight AND it has two endpoints. Accept pointing plus brief speech if writing is the barrier; score the geometry, not the English.",
+      "key_note": "A sentence that does not refer to the drawing ('because it is a segment') is not evidence. Ask the learner to show the two ends."
+    },
+    {
+      "id": "B2",
+      "type": "long_answer",
+      "objective_ids": [
+        "S2"
+      ],
+      "role": "production",
+      "stem": "Choose one drawing where you ticked No. Write its number. Show why it is **not** one line segment.",
+      "answer_space": {
+        "kind": "lines",
+        "lines": 3
+      },
+      "rubric": "Any No item (2, 3, 5 or 7). One correctly identified failed condition is enough: 'not straight' (2, 7) or 'it goes on / the arrow means no end' (3, 5).",
+      "key_note": "Record which failed condition each learner names; a class that only ever says 'not straight' has not been tested on the arrow convention."
+    },
+    {
+      "id": "C1",
+      "type": "short_answer",
+      "objective_ids": [
+        "S3"
+      ],
+      "role": "expansion",
+      "stem": "Name this line segment.",
+      "figure_ids": [
+        "FC1"
+      ],
+      "answer": "PQ",
+      "accept": [
+        "QP",
+        "segment PQ",
+        "line segment PQ",
+        "segment QP"
+      ],
+      "answer_space": {
+        "kind": "inline",
+        "width_mm": 35
+      },
+      "key_note": "PQ or QP: a segment is named by its two endpoints in either order. M is marked on the segment on purpose: a learner who names it PM or MQ is reading a labelled point as an end, which is what A4 also tests.",
+      "error_notes": [
+        {
+          "probes": "MC3",
+          "looks_like": "Writes PM or MQ instead of PQ",
+          "kind": "candidate_misrule",
+          "means": "M is being treated as an end of the path, the same rule as ticking No on A4",
+          "respond": "Run a finger along the whole path: it stops at P and at Q. M is a point on the way, not an end."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "type": "draw",
+      "objective_ids": [
+        "S4"
+      ],
+      "role": "production",
+      "stem": "Use a ruler. Draw a different line segment. Label its two endpoints.",
+      "answer_space": {
+        "kind": "box",
+        "height_mm": 38,
+        "style": "dots"
+      },
+      "rubric": "A straight segment with two marked, labelled endpoints, in any direction or length. Score ruler and pencil control separately from the geometrical intention.",
+      "key_note": "If the drawing is wobbly but both ends are marked and named, the concept is there; note the motor difficulty separately."
+    },
+    {
+      "id": "C3",
+      "type": "long_answer",
+      "objective_ids": [
+        "S5"
+      ],
+      "role": "expansion",
+      "stem": "Find a straight edge near you, like one edge of your notebook. Write what it is. Where are its two ends?",
+      "answer_space": {
+        "kind": "lines",
+        "lines": 3
+      },
+      "rubric": "Names a particular straight edge or crease (not the whole object) and locates both ends (words, pointing or a small sketch). 'The table' alone is insufficient; 'the long edge of my notebook, from this corner to that corner' is sufficient.",
+      "key_note": "The object is not the segment; a particular edge provides the model."
+    }
+  ],
+  "key_extras": {
+    "reteach": [
+      {
+        "if": "three or more learners tick Yes on 2 or 7",
+        "then": "teach a small contrast set: the same endpoints with a straight path and a bent path, same ink and labels. Then rejoin mixed practice with new items."
+      },
+      {
+        "if": "learners tick Yes on 3 or 5",
+        "then": "return to the arrow-convention slides. The arrow is notation and must not be removed to make items easier."
+      },
+      {
+        "if": "learners tick No on 4",
+        "then": "ask 'where does the whole path end?' while tracing it; then ask about the whole drawing again with a new internal-point item."
+      }
+    ],
+    "notes": "Record the first answer before any help. Score the geometrical decision separately from English production and from drawing control. The four-item readiness gate that precedes this sheet is a prototype policy, not a universal rule."
+  },
+  "justifications": {
+    "DUP_STEM": "The same question on every drawing is the point of the check: the wording stays stable while the drawing changes (DI wording principle).",
+    "GUESSING_LOAD": "Section B asks for the deciding feature for one yes and one no, which is where the evidence comes from; eight quick decisions keep the check inside 15 minutes, as in the kit's exit check."
+  },
+  "provenance": {
+    "author": "classroom-worksheet-builder worked example, adapted from the DI LLM Production Kit exit check",
+    "created": "2026-09-09",
+    "status": "draft"
+  }
+}
